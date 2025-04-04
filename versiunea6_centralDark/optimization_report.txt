@@ -1,0 +1,3091 @@
+Optimization Report
+===================
+
+Twins Optimization - N = 2, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 4.8297
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 4.8297
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 2, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 5.4146
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 3.2300
+    Topological charge (l): 0
+
+Twins Optimization - N = 2, alpha = 0.5, Objective Function = difference
+Objective Value: -1.856146
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 3.4983
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 3.4983
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 2, alpha = 0.5, Objective Function = difference
+Objective Value: -1.856146
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 5.1478
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 5.1482
+    Topological charge (l): 0
+
+Twins Optimization - N = 3, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 2.2103
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 2.2103
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 2.2103
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 3, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 0.2199
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.8600
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 5.6573
+    Topological charge (l): 0
+
+Twins Optimization - N = 3, alpha = 0.5, Objective Function = difference
+Objective Value: -2.784219
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 4.3688
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 4.3688
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 4.3688
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 3, alpha = 0.5, Objective Function = difference
+Objective Value: -2.784219
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 3.6835
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5773
+    Phase (phi): 3.6834
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 3.6836
+    Topological charge (l): 0
+
+Twins Optimization - N = 4, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 1.4948
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 1.4948
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 1.4948
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 1.4948
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 4, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 6.2446
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 0.0086
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.8437
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.5300
+    Topological charge (l): 0
+
+Twins Optimization - N = 4, alpha = 0.5, Objective Function = difference
+Objective Value: -3.712292
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.9503
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.9503
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.9503
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.9503
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 4, alpha = 0.5, Objective Function = difference
+Objective Value: -2.784219
+  Vortex 1:
+    Amplitude (A): 0.0000
+    Phase (phi): 5.3904
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5773
+    Phase (phi): 3.4078
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 3.4079
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5774
+    Phase (phi): 3.4078
+    Topological charge (l): 0
+
+Twins Optimization - N = 5, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 0.9858
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 0.9858
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 0.9858
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 0.9858
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 0.9858
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 5, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.1824
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.9218
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.2878
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 2.0876
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 4.1558
+    Topological charge (l): 0
+
+Twins Optimization - N = 5, alpha = 0.5, Objective Function = difference
+Objective Value: -4.640365
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 5.9963
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 5.9963
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 5.9963
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 5.9963
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 5.9963
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 5, alpha = 0.5, Objective Function = difference
+Objective Value: -4.640364
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.9220
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.9223
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4473
+    Phase (phi): 1.9222
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.9227
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.9220
+    Topological charge (l): 0
+
+Twins Optimization - N = 6, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 6.2296
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 6.2296
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 6.2296
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 6.2296
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 6.2296
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 6.2296
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 6, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 6.2637
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.9494
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 1.3568
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.9250
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.1204
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.1776
+    Topological charge (l): 0
+
+Twins Optimization - N = 6, alpha = 0.5, Objective Function = difference
+Objective Value: -5.568438
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4101
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4101
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4101
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4101
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4101
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4101
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 6, alpha = 0.5, Objective Function = difference
+Objective Value: -3.712292
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.1640
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.1641
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.0000
+    Phase (phi): 2.4534
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5001
+    Phase (phi): 5.1644
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.0000
+    Phase (phi): 2.5987
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4998
+    Phase (phi): 5.1643
+    Topological charge (l): 0
+
+Twins Optimization - N = 7, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.8547
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.8547
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.8547
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.8547
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.8547
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.8547
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.8547
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 7, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.6680
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 0.3030
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 0.5501
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3780
+    Phase (phi): 3.3846
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.8000
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 0.5490
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 0.4351
+    Topological charge (l): 0
+
+Twins Optimization - N = 7, alpha = 0.5, Objective Function = difference
+Objective Value: -6.496511
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.7231
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.7231
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.7231
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.7231
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.7231
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.7231
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.7231
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 7, alpha = 0.5, Objective Function = difference
+Objective Value: -5.568438
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.5192
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.5193
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.0000
+    Phase (phi): 5.7514
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4083
+    Phase (phi): 2.5193
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.5192
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.5192
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.4083
+    Phase (phi): 2.5190
+    Topological charge (l): 0
+
+Twins Optimization - N = 8, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.7236
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.7236
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.7236
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.7236
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.7236
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.7236
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.7236
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.7236
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 8, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.9621
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.5446
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 5.0750
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 4.1583
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 3.9404
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 5.7459
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 5.7615
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.3349
+    Topological charge (l): 0
+
+Twins Optimization - N = 8, alpha = 0.5, Objective Function = difference
+Objective Value: -7.424583
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.5958
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.5958
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.5958
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.5958
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.5958
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.5958
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.5958
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.5958
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 8, alpha = 0.5, Objective Function = difference
+Objective Value: -7.424583
+  Vortex 1:
+    Amplitude (A): 0.3535
+    Phase (phi): 2.8157
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.8156
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3535
+    Phase (phi): 2.8160
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.8157
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.8158
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.8157
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3535
+    Phase (phi): 2.8157
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.8157
+    Topological charge (l): 0
+
+Twins Optimization - N = 9, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.0770
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.0770
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.0770
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.0770
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.0770
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.0770
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.0770
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.0770
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.0770
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 9, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.4735
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.8965
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.2417
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3988
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.5458
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.5573
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.7960
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.1465
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.1748
+    Topological charge (l): 0
+
+Twins Optimization - N = 9, alpha = 0.5, Objective Function = difference
+Objective Value: -8.352656
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.2191
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.2191
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.2191
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.2191
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.2191
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.2191
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.2191
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.2191
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.2191
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 9, alpha = 0.5, Objective Function = difference
+Objective Value: -7.424584
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3535
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3535
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.0000
+    Phase (phi): 3.3857
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+
+Twins Optimization - N = 10, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3771
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 10, alpha = 0.5, Objective Function = ratio
+Objective Value: -13.902971
+  Vortex 1:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8143
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 5.0886
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.7258
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.5631
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.7396
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.6770
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.1020
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6090
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.9770
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 5.8603
+    Topological charge (l): 0
+
+Twins Optimization - N = 10, alpha = 0.5, Objective Function = difference
+Objective Value: -9.280729
+  Vortex 1:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.0642
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 10, alpha = 0.5, Objective Function = difference
+Objective Value: -7.424583
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.0000
+    Phase (phi): 3.8679
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.0000
+    Phase (phi): 3.8616
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+
+Twins Optimization - N = 2, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 0.3386
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 0.3386
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 2, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.125994
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 4.2411
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 1.1100
+    Topological charge (l): 0
+
+Twins Optimization - N = 2, alpha = 1.0, Objective Function = difference
+Objective Value: -1.969755
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 5.5074
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 5.5074
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 2, alpha = 1.0, Objective Function = difference
+Objective Value: -1.969755
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 4.0064
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 4.0064
+    Topological charge (l): 0
+
+Twins Optimization - N = 3, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 5.9409
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 5.9409
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 5.9409
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 3, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 0.0138
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 0.6254
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 5.9330
+    Topological charge (l): 0
+
+Twins Optimization - N = 3, alpha = 1.0, Objective Function = difference
+Objective Value: -2.954632
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.6419
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.6419
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.6419
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 3, alpha = 1.0, Objective Function = difference
+Objective Value: -1.969755
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 1.2150
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 1.2151
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.0000
+    Phase (phi): 4.7565
+    Topological charge (l): 0
+
+Twins Optimization - N = 4, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.8516
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.8516
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.8516
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.8516
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 4, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 3.7573
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 0.3893
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 3.7357
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.8843
+    Topological charge (l): 0
+
+Twins Optimization - N = 4, alpha = 1.0, Objective Function = difference
+Objective Value: -3.939509
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 0.8057
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 0.8057
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 0.8057
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 0.8057
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 4, alpha = 1.0, Objective Function = difference
+Objective Value: -2.954632
+  Vortex 1:
+    Amplitude (A): 0.5773
+    Phase (phi): 4.8342
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 4.8342
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 4.8342
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.0000
+    Phase (phi): 1.6354
+    Topological charge (l): 0
+
+Twins Optimization - N = 5, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.7629
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.7629
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.7629
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.7629
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.7629
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 5, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.6899
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.8779
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 0.2407
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.5919
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 0.0762
+    Topological charge (l): 0
+
+Twins Optimization - N = 5, alpha = 1.0, Objective Function = difference
+Objective Value: -4.924387
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 4.1867
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 4.1867
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 4.1867
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 4.1867
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 4.1867
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 5, alpha = 1.0, Objective Function = difference
+Objective Value: -3.939510
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.0000
+    Phase (phi): 2.9560
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.5000
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+
+Twins Optimization - N = 6, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.4130
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.4130
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.4130
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.4130
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.4130
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.4130
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 6, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 1.8072
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.6773
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 1.7016
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4259
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 1.2063
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.1586
+    Topological charge (l): 0
+
+Twins Optimization - N = 6, alpha = 1.0, Objective Function = difference
+Objective Value: -5.909264
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4284
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4284
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4284
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4284
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4284
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.4284
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 6, alpha = 1.0, Objective Function = difference
+Objective Value: -5.909264
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 1.9883
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4083
+    Phase (phi): 1.9882
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 1.9882
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4083
+    Phase (phi): 1.9882
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4083
+    Phase (phi): 1.9882
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 1.9881
+    Topological charge (l): 0
+
+Twins Optimization - N = 7, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.5111
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.5111
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.5111
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.5111
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.5111
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.5111
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.5111
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 7, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.9711
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 0.8486
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.0499
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.0406
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.4428
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.0003
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.9194
+    Topological charge (l): 0
+
+Twins Optimization - N = 7, alpha = 1.0, Objective Function = difference
+Objective Value: -6.894142
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.2352
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.2352
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.2352
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.2352
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.2352
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.2352
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.2352
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 7, alpha = 1.0, Objective Function = difference
+Objective Value: -6.894142
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.5128
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.5128
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.5128
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3779
+    Phase (phi): 4.5128
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.5129
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3779
+    Phase (phi): 4.5129
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.5127
+    Topological charge (l): 0
+
+Twins Optimization - N = 8, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1179
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1179
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1179
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1179
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1179
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1179
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1179
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1179
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 8, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.2836
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.3689
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 5.8114
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.6000
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 5.9378
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 4.7466
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.5064
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 5.5032
+    Topological charge (l): 0
+
+Twins Optimization - N = 8, alpha = 1.0, Objective Function = difference
+Objective Value: -7.879019
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.4402
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.4402
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.4402
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.4402
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.4402
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.4402
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.4402
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.4402
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 8, alpha = 1.0, Objective Function = difference
+Objective Value: -7.879019
+  Vortex 1:
+    Amplitude (A): 0.3535
+    Phase (phi): 4.0978
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3535
+    Phase (phi): 4.0977
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 4.0978
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3535
+    Phase (phi): 4.0977
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 4.0978
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 4.0977
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 4.0977
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 4.0977
+    Topological charge (l): 0
+
+Twins Optimization - N = 9, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3758
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3758
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3758
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3758
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3758
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3758
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3758
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3758
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.3758
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 9, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3698
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 1.0860
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.6037
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.4731
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.5367
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.6631
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.5272
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.5042
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.7430
+    Topological charge (l): 0
+
+Twins Optimization - N = 9, alpha = 1.0, Objective Function = difference
+Objective Value: -8.863896
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2068
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2068
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2068
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2068
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2068
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2068
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2068
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2068
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2068
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 9, alpha = 1.0, Objective Function = difference
+Objective Value: -8.863896
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2830
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2830
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2831
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2830
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2831
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 6.2831
+    Topological charge (l): 0
+
+Twins Optimization - N = 10, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.6462
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 10, alpha = 1.0, Objective Function = ratio
+Objective Value: -66.126074
+  Vortex 1:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.2230
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.3965
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0839
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3162
+    Phase (phi): 5.7701
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.2607
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 0.9046
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.1425
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.3077
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0293
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 0.2360
+    Topological charge (l): 0
+
+Twins Optimization - N = 10, alpha = 1.0, Objective Function = difference
+Objective Value: -9.848774
+  Vortex 1:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0579
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 10, alpha = 1.0, Objective Function = difference
+Objective Value: -9.848775
+  Vortex 1:
+    Amplitude (A): 0.3163
+    Phase (phi): 2.7077
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.7077
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.7077
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3163
+    Phase (phi): 2.7078
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3163
+    Phase (phi): 2.7078
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.7078
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.7078
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.7078
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.7077
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.7077
+    Topological charge (l): 0
+
+Twins Optimization - N = 2, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 3.8910
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 3.8910
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 2, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 5.5013
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 4.6300
+    Topological charge (l): 0
+
+Twins Optimization - N = 2, alpha = 1.5, Objective Function = difference
+Objective Value: -1.992028
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 1.6538
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 1.6538
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 2, alpha = 1.5, Objective Function = difference
+Objective Value: -1.992028
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 5.9554
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 5.9554
+    Topological charge (l): 0
+
+Twins Optimization - N = 3, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.3842
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.3842
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.3842
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 3, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889189
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 3.1095
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 4.9239
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 0.6526
+    Topological charge (l): 0
+
+Twins Optimization - N = 3, alpha = 1.5, Objective Function = difference
+Objective Value: -2.988043
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.2681
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.2681
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 1.2681
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 3, alpha = 1.5, Objective Function = difference
+Objective Value: -2.988043
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 2.2816
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5774
+    Phase (phi): 2.2816
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5773
+    Phase (phi): 2.2816
+    Topological charge (l): 0
+
+Twins Optimization - N = 4, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.7047
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.7047
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.7047
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.7047
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 4, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 4.0482
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.8604
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 0.2158
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 1.7069
+    Topological charge (l): 0
+
+Twins Optimization - N = 4, alpha = 1.5, Objective Function = difference
+Objective Value: -3.984057
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.3207
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.3207
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.3207
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.3207
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 4, alpha = 1.5, Objective Function = difference
+Objective Value: -2.988043
+  Vortex 1:
+    Amplitude (A): 0.5774
+    Phase (phi): 3.5269
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5773
+    Phase (phi): 3.5267
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5773
+    Phase (phi): 3.5267
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.0000
+    Phase (phi): 1.4691
+    Topological charge (l): 0
+
+Twins Optimization - N = 5, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.8348
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.8348
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.8348
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.8348
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.8348
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 5, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 0.1440
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 2.3570
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.9965
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.7504
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 5.2843
+    Topological charge (l): 0
+
+Twins Optimization - N = 5, alpha = 1.5, Objective Function = difference
+Objective Value: -4.980071
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 6.1482
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 6.1482
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 6.1482
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 6.1482
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 6.1482
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 5, alpha = 1.5, Objective Function = difference
+Objective Value: -3.984057
+  Vortex 1:
+    Amplitude (A): 0.5000
+    Phase (phi): 2.8863
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5001
+    Phase (phi): 2.8862
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.0000
+    Phase (phi): 0.6277
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5000
+    Phase (phi): 2.8861
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.5000
+    Phase (phi): 2.8861
+    Topological charge (l): 0
+
+Twins Optimization - N = 6, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.4740
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.4740
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.4740
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.4740
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.4740
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.4740
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 6, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889189
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.4184
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.4175
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.3448
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 4.6984
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.9254
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 3.1853
+    Topological charge (l): 0
+
+Twins Optimization - N = 6, alpha = 1.5, Objective Function = difference
+Objective Value: -5.976085
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.8448
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.8448
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.8448
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.8448
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.8448
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4082
+    Phase (phi): 5.8448
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 6, alpha = 1.5, Objective Function = difference
+Objective Value: -5.976086
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4083
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4083
+    Phase (phi): 6.2831
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4082
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4083
+    Phase (phi): 6.2831
+    Topological charge (l): 0
+
+Twins Optimization - N = 7, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.5617
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.5617
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.5617
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.5617
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.5617
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.5617
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.5617
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 7, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 1.1837
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 4.4459
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 3.8320
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.0369
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 5.4915
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 2.1922
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 0.7982
+    Topological charge (l): 0
+
+Twins Optimization - N = 7, alpha = 1.5, Objective Function = difference
+Objective Value: -6.972099
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.1607
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.1607
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.1607
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.1607
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.1607
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.1607
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.1607
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 7, alpha = 1.5, Objective Function = difference
+Objective Value: -3.984057
+  Vortex 1:
+    Amplitude (A): 0.0000
+    Phase (phi): 1.7710
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.0000
+    Phase (phi): 0.5925
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5001
+    Phase (phi): 5.1629
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.0000
+    Phase (phi): 2.5901
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.1627
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.1631
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.5000
+    Phase (phi): 5.1627
+    Topological charge (l): 0
+
+Twins Optimization - N = 8, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1857
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1857
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1857
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1857
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1857
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1857
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1857
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 6.1857
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 8, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.3173
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 3.8307
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.0850
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.3447
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.0035
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 3.0796
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 0.1855
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 1.1898
+    Topological charge (l): 0
+
+Twins Optimization - N = 8, alpha = 1.5, Objective Function = difference
+Objective Value: -7.968113
+  Vortex 1:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.6828
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.6828
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.6828
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.6828
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.6828
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.6828
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.6828
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3536
+    Phase (phi): 2.6828
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 8, alpha = 1.5, Objective Function = difference
+Objective Value: -5.976085
+  Vortex 1:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.1803
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.0000
+    Phase (phi): 4.6965
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.1803
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.1803
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.0000
+    Phase (phi): 5.0032
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4083
+    Phase (phi): 2.1801
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.1804
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.4082
+    Phase (phi): 2.1802
+    Topological charge (l): 0
+
+Twins Optimization - N = 9, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3239
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3239
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3239
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3239
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3239
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3239
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3239
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3239
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.3239
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 9, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.9986
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.8875
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 0.5076
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 5.9734
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 1.8055
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 2.1334
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 1.2062
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.5741
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 3.6592
+    Topological charge (l): 0
+
+Twins Optimization - N = 9, alpha = 1.5, Objective Function = difference
+Objective Value: -8.964128
+  Vortex 1:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.6029
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.6029
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.6029
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.6029
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.6029
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.6029
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.6029
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.6029
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3333
+    Phase (phi): 4.6029
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 9, alpha = 1.5, Objective Function = difference
+Objective Value: -5.976085
+  Vortex 1:
+    Amplitude (A): 0.0000
+    Phase (phi): 5.5195
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4082
+    Phase (phi): 3.1538
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4083
+    Phase (phi): 3.1539
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4082
+    Phase (phi): 3.1540
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4083
+    Phase (phi): 3.1540
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.4083
+    Phase (phi): 3.1539
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.0000
+    Phase (phi): 1.3494
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.0000
+    Phase (phi): 6.0403
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.4083
+    Phase (phi): 3.1537
+    Topological charge (l): 0
+
+Twins Optimization - N = 10, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889190
+  Vortex 1:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.2850
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 10, alpha = 1.5, Objective Function = ratio
+Objective Value: -250.889189
+  Vortex 1:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.4702
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 6.0582
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 5.6882
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3162
+    Phase (phi): 0.6141
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.1921
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 1.3654
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 4.6028
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.5243
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.2227
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 3.4442
+    Topological charge (l): 0
+
+Twins Optimization - N = 10, alpha = 1.5, Objective Function = difference
+Objective Value: -9.960142
+  Vortex 1:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3162
+    Phase (phi): 2.8979
+    Topological charge (l): 0
+
+Non-Twins Optimization - N = 10, alpha = 1.5, Objective Function = difference
+Objective Value: -6.972099
+  Vortex 1:
+    Amplitude (A): 0.3780
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.0000
+    Phase (phi): 3.1875
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 6:
+    Amplitude (A): 0.3780
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 7:
+    Amplitude (A): 0.0000
+    Phase (phi): 3.2424
+    Topological charge (l): 0
+  Vortex 8:
+    Amplitude (A): 0.0000
+    Phase (phi): 3.2330
+    Topological charge (l): 0
+  Vortex 9:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 10:
+    Amplitude (A): 0.3780
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+
+Best Results for Each Configuration:
+===================================
+
+Alpha = 0.5, Objective Function = ratio, Configuration = Twins
+  Best Configuration: N = 10
+  Objective Value: -13.902971
+  Vortex Parameters:
+    Vortex 1: A = 0.3162, phi = 3.3771, l = 0
+    Vortex 2: A = 0.3162, phi = 3.3771, l = 0
+    Vortex 3: A = 0.3162, phi = 3.3771, l = 0
+    Vortex 4: A = 0.3162, phi = 3.3771, l = 0
+    Vortex 5: A = 0.3162, phi = 3.3771, l = 0
+    Vortex 6: A = 0.3162, phi = 3.3771, l = 0
+    Vortex 7: A = 0.3162, phi = 3.3771, l = 0
+    Vortex 8: A = 0.3162, phi = 3.3771, l = 0
+    Vortex 9: A = 0.3162, phi = 3.3771, l = 0
+    Vortex 10: A = 0.3162, phi = 3.3771, l = 0
+
+Alpha = 0.5, Objective Function = ratio, Configuration = Non-Twins
+  Best Configuration: N = 10
+  Objective Value: -13.902971
+  Vortex Parameters:
+    Vortex 1: A = 0.3162, phi = 2.8143, l = 0
+    Vortex 2: A = 0.3162, phi = 5.0886, l = 0
+    Vortex 3: A = 0.3162, phi = 4.7258, l = 0
+    Vortex 4: A = 0.3162, phi = 2.5631, l = 0
+    Vortex 5: A = 0.3162, phi = 2.7396, l = 0
+    Vortex 6: A = 0.3162, phi = 4.6770, l = 0
+    Vortex 7: A = 0.3162, phi = 4.1020, l = 0
+    Vortex 8: A = 0.3162, phi = 3.6090, l = 0
+    Vortex 9: A = 0.3162, phi = 3.9770, l = 0
+    Vortex 10: A = 0.3162, phi = 5.8603, l = 0
+
+Alpha = 0.5, Objective Function = difference, Configuration = Twins
+  Best Configuration: N = 10
+  Objective Value: -9.280729
+  Vortex Parameters:
+    Vortex 1: A = 0.3162, phi = 1.0642, l = 0
+    Vortex 2: A = 0.3162, phi = 1.0642, l = 0
+    Vortex 3: A = 0.3162, phi = 1.0642, l = 0
+    Vortex 4: A = 0.3162, phi = 1.0642, l = 0
+    Vortex 5: A = 0.3162, phi = 1.0642, l = 0
+    Vortex 6: A = 0.3162, phi = 1.0642, l = 0
+    Vortex 7: A = 0.3162, phi = 1.0642, l = 0
+    Vortex 8: A = 0.3162, phi = 1.0642, l = 0
+    Vortex 9: A = 0.3162, phi = 1.0642, l = 0
+    Vortex 10: A = 0.3162, phi = 1.0642, l = 0
+
+Alpha = 0.5, Objective Function = difference, Configuration = Non-Twins
+  Best Configuration: N = 9
+  Objective Value: -7.424584
+  Vortex Parameters:
+    Vortex 1: A = 0.3536, phi = 6.2832, l = 0
+    Vortex 2: A = 0.3535, phi = 0.0000, l = 0
+    Vortex 3: A = 0.3536, phi = 6.2832, l = 0
+    Vortex 4: A = 0.3535, phi = 6.2832, l = 0
+    Vortex 5: A = 0.0000, phi = 3.3857, l = 0
+    Vortex 6: A = 0.3536, phi = 0.0000, l = 0
+    Vortex 7: A = 0.3536, phi = 6.2832, l = 0
+    Vortex 8: A = 0.3536, phi = 6.2832, l = 0
+    Vortex 9: A = 0.3536, phi = 6.2832, l = 0
+
+Alpha = 1.0, Objective Function = ratio, Configuration = Twins
+  Best Configuration: N = 10
+  Objective Value: -66.126074
+  Vortex Parameters:
+    Vortex 1: A = 0.3162, phi = 3.6462, l = 0
+    Vortex 2: A = 0.3162, phi = 3.6462, l = 0
+    Vortex 3: A = 0.3162, phi = 3.6462, l = 0
+    Vortex 4: A = 0.3162, phi = 3.6462, l = 0
+    Vortex 5: A = 0.3162, phi = 3.6462, l = 0
+    Vortex 6: A = 0.3162, phi = 3.6462, l = 0
+    Vortex 7: A = 0.3162, phi = 3.6462, l = 0
+    Vortex 8: A = 0.3162, phi = 3.6462, l = 0
+    Vortex 9: A = 0.3162, phi = 3.6462, l = 0
+    Vortex 10: A = 0.3162, phi = 3.6462, l = 0
+
+Alpha = 1.0, Objective Function = ratio, Configuration = Non-Twins
+  Best Configuration: N = 8
+  Objective Value: -66.126074
+  Vortex Parameters:
+    Vortex 1: A = 0.3536, phi = 1.2836, l = 0
+    Vortex 2: A = 0.3536, phi = 0.3689, l = 0
+    Vortex 3: A = 0.3536, phi = 5.8114, l = 0
+    Vortex 4: A = 0.3536, phi = 1.6000, l = 0
+    Vortex 5: A = 0.3536, phi = 5.9378, l = 0
+    Vortex 6: A = 0.3536, phi = 4.7466, l = 0
+    Vortex 7: A = 0.3536, phi = 0.5064, l = 0
+    Vortex 8: A = 0.3536, phi = 5.5032, l = 0
+
+Alpha = 1.0, Objective Function = difference, Configuration = Twins
+  Best Configuration: N = 10
+  Objective Value: -9.848774
+  Vortex Parameters:
+    Vortex 1: A = 0.3162, phi = 6.0579, l = 0
+    Vortex 2: A = 0.3162, phi = 6.0579, l = 0
+    Vortex 3: A = 0.3162, phi = 6.0579, l = 0
+    Vortex 4: A = 0.3162, phi = 6.0579, l = 0
+    Vortex 5: A = 0.3162, phi = 6.0579, l = 0
+    Vortex 6: A = 0.3162, phi = 6.0579, l = 0
+    Vortex 7: A = 0.3162, phi = 6.0579, l = 0
+    Vortex 8: A = 0.3162, phi = 6.0579, l = 0
+    Vortex 9: A = 0.3162, phi = 6.0579, l = 0
+    Vortex 10: A = 0.3162, phi = 6.0579, l = 0
+
+Alpha = 1.0, Objective Function = difference, Configuration = Non-Twins
+  Best Configuration: N = 10
+  Objective Value: -9.848775
+  Vortex Parameters:
+    Vortex 1: A = 0.3163, phi = 2.7077, l = 0
+    Vortex 2: A = 0.3162, phi = 2.7077, l = 0
+    Vortex 3: A = 0.3162, phi = 2.7077, l = 0
+    Vortex 4: A = 0.3163, phi = 2.7078, l = 0
+    Vortex 5: A = 0.3163, phi = 2.7078, l = 0
+    Vortex 6: A = 0.3162, phi = 2.7078, l = 0
+    Vortex 7: A = 0.3162, phi = 2.7078, l = 0
+    Vortex 8: A = 0.3162, phi = 2.7078, l = 0
+    Vortex 9: A = 0.3162, phi = 2.7077, l = 0
+    Vortex 10: A = 0.3162, phi = 2.7077, l = 0
+
+Alpha = 1.5, Objective Function = ratio, Configuration = Twins
+  Best Configuration: N = 10
+  Objective Value: -250.889190
+  Vortex Parameters:
+    Vortex 1: A = 0.3162, phi = 4.2850, l = 0
+    Vortex 2: A = 0.3162, phi = 4.2850, l = 0
+    Vortex 3: A = 0.3162, phi = 4.2850, l = 0
+    Vortex 4: A = 0.3162, phi = 4.2850, l = 0
+    Vortex 5: A = 0.3162, phi = 4.2850, l = 0
+    Vortex 6: A = 0.3162, phi = 4.2850, l = 0
+    Vortex 7: A = 0.3162, phi = 4.2850, l = 0
+    Vortex 8: A = 0.3162, phi = 4.2850, l = 0
+    Vortex 9: A = 0.3162, phi = 4.2850, l = 0
+    Vortex 10: A = 0.3162, phi = 4.2850, l = 0
+
+Alpha = 1.5, Objective Function = ratio, Configuration = Non-Twins
+  Best Configuration: N = 2
+  Objective Value: -250.889190
+  Vortex Parameters:
+    Vortex 1: A = 0.7071, phi = 5.5013, l = 0
+    Vortex 2: A = 0.7071, phi = 4.6300, l = 0
+
+Alpha = 1.5, Objective Function = difference, Configuration = Twins
+  Best Configuration: N = 10
+  Objective Value: -9.960142
+  Vortex Parameters:
+    Vortex 1: A = 0.3162, phi = 2.8979, l = 0
+    Vortex 2: A = 0.3162, phi = 2.8979, l = 0
+    Vortex 3: A = 0.3162, phi = 2.8979, l = 0
+    Vortex 4: A = 0.3162, phi = 2.8979, l = 0
+    Vortex 5: A = 0.3162, phi = 2.8979, l = 0
+    Vortex 6: A = 0.3162, phi = 2.8979, l = 0
+    Vortex 7: A = 0.3162, phi = 2.8979, l = 0
+    Vortex 8: A = 0.3162, phi = 2.8979, l = 0
+    Vortex 9: A = 0.3162, phi = 2.8979, l = 0
+    Vortex 10: A = 0.3162, phi = 2.8979, l = 0
+
+Alpha = 1.5, Objective Function = difference, Configuration = Non-Twins
+  Best Configuration: N = 10
+  Objective Value: -6.972099
+  Vortex Parameters:
+    Vortex 1: A = 0.3780, phi = 0.0000, l = 0
+    Vortex 2: A = 0.3780, phi = 6.2832, l = 0
+    Vortex 3: A = 0.3780, phi = 6.2832, l = 0
+    Vortex 4: A = 0.0000, phi = 3.1875, l = 0
+    Vortex 5: A = 0.3780, phi = 6.2832, l = 0
+    Vortex 6: A = 0.3780, phi = 0.0000, l = 0
+    Vortex 7: A = 0.0000, phi = 3.2424, l = 0
+    Vortex 8: A = 0.0000, phi = 3.2330, l = 0
+    Vortex 9: A = 0.3780, phi = 6.2832, l = 0
+    Vortex 10: A = 0.3780, phi = 6.2832, l = 0
+

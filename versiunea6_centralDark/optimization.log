@@ -1,0 +1,867 @@
+2024-10-16 13:17:30,382 Available CPU cores: 16
+2024-10-16 13:17:30,382 Available memory: 11.69 GB
+2024-10-16 13:17:30,382 Running Twin Vortices Optimization for N = 2, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:30,445 Optimization successful for Twins - N = 2, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:30,445   Vortex 1: A = 0.7071, phi = 4.8297, l = 0
+2024-10-16 13:17:30,445   Vortex 2: A = 0.7071, phi = 4.8297, l = 0
+2024-10-16 13:17:31,133 Running Non-Twin Vortices Optimization for N = 2, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:31,222 Optimization successful for Non-Twins - N = 2, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:31,222   Vortex 1: A = 0.7071, phi = 5.4146, l = 0
+2024-10-16 13:17:31,222   Vortex 2: A = 0.7071, phi = 3.2300, l = 0
+2024-10-16 13:17:31,494 Running Twin Vortices Optimization for N = 2, alpha = 0.5, Objective = difference
+2024-10-16 13:17:31,545 Optimization successful for Twins - N = 2, alpha = 0.5, Objective = Difference: Objective Value = -1.856146
+2024-10-16 13:17:31,546   Vortex 1: A = 0.7071, phi = 3.4983, l = 0
+2024-10-16 13:17:31,546   Vortex 2: A = 0.7071, phi = 3.4983, l = 0
+2024-10-16 13:17:31,824 Running Non-Twin Vortices Optimization for N = 2, alpha = 0.5, Objective = difference
+2024-10-16 13:17:32,162 Optimization successful for Non-Twins - N = 2, alpha = 0.5, Objective = Difference: Objective Value = -1.856146
+2024-10-16 13:17:32,162   Vortex 1: A = 0.7071, phi = 5.1478, l = 0
+2024-10-16 13:17:32,162   Vortex 2: A = 0.7071, phi = 5.1482, l = 0
+2024-10-16 13:17:32,437 Running Twin Vortices Optimization for N = 3, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:32,498 Optimization successful for Twins - N = 3, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:32,499   Vortex 1: A = 0.5774, phi = 2.2103, l = 0
+2024-10-16 13:17:32,499   Vortex 2: A = 0.5774, phi = 2.2103, l = 0
+2024-10-16 13:17:32,499   Vortex 3: A = 0.5774, phi = 2.2103, l = 0
+2024-10-16 13:17:32,819 Running Non-Twin Vortices Optimization for N = 3, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:32,927 Optimization successful for Non-Twins - N = 3, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:32,927   Vortex 1: A = 0.5774, phi = 0.2199, l = 0
+2024-10-16 13:17:32,927   Vortex 2: A = 0.5774, phi = 1.8600, l = 0
+2024-10-16 13:17:32,927   Vortex 3: A = 0.5774, phi = 5.6573, l = 0
+2024-10-16 13:17:33,191 Running Twin Vortices Optimization for N = 3, alpha = 0.5, Objective = difference
+2024-10-16 13:17:33,249 Optimization successful for Twins - N = 3, alpha = 0.5, Objective = Difference: Objective Value = -2.784219
+2024-10-16 13:17:33,249   Vortex 1: A = 0.5774, phi = 4.3688, l = 0
+2024-10-16 13:17:33,249   Vortex 2: A = 0.5774, phi = 4.3688, l = 0
+2024-10-16 13:17:33,249   Vortex 3: A = 0.5774, phi = 4.3688, l = 0
+2024-10-16 13:17:33,528 Running Non-Twin Vortices Optimization for N = 3, alpha = 0.5, Objective = difference
+2024-10-16 13:17:34,663 Optimization successful for Non-Twins - N = 3, alpha = 0.5, Objective = Difference: Objective Value = -2.784219
+2024-10-16 13:17:34,663   Vortex 1: A = 0.5774, phi = 3.6835, l = 0
+2024-10-16 13:17:34,663   Vortex 2: A = 0.5773, phi = 3.6834, l = 0
+2024-10-16 13:17:34,663   Vortex 3: A = 0.5774, phi = 3.6836, l = 0
+2024-10-16 13:17:34,943 Running Twin Vortices Optimization for N = 4, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:35,017 Optimization successful for Twins - N = 4, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:35,017   Vortex 1: A = 0.5000, phi = 1.4948, l = 0
+2024-10-16 13:17:35,017   Vortex 2: A = 0.5000, phi = 1.4948, l = 0
+2024-10-16 13:17:35,017   Vortex 3: A = 0.5000, phi = 1.4948, l = 0
+2024-10-16 13:17:35,017   Vortex 4: A = 0.5000, phi = 1.4948, l = 0
+2024-10-16 13:17:35,364 Running Non-Twin Vortices Optimization for N = 4, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:35,548 Optimization successful for Non-Twins - N = 4, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:35,548   Vortex 1: A = 0.5000, phi = 6.2446, l = 0
+2024-10-16 13:17:35,548   Vortex 2: A = 0.5000, phi = 0.0086, l = 0
+2024-10-16 13:17:35,548   Vortex 3: A = 0.5000, phi = 4.8437, l = 0
+2024-10-16 13:17:35,548   Vortex 4: A = 0.5000, phi = 5.5300, l = 0
+2024-10-16 13:17:35,824 Running Twin Vortices Optimization for N = 4, alpha = 0.5, Objective = difference
+2024-10-16 13:17:35,897 Optimization successful for Twins - N = 4, alpha = 0.5, Objective = Difference: Objective Value = -3.712292
+2024-10-16 13:17:35,897   Vortex 1: A = 0.5000, phi = 5.9503, l = 0
+2024-10-16 13:17:35,897   Vortex 2: A = 0.5000, phi = 5.9503, l = 0
+2024-10-16 13:17:35,897   Vortex 3: A = 0.5000, phi = 5.9503, l = 0
+2024-10-16 13:17:35,897   Vortex 4: A = 0.5000, phi = 5.9503, l = 0
+2024-10-16 13:17:36,184 Running Non-Twin Vortices Optimization for N = 4, alpha = 0.5, Objective = difference
+2024-10-16 13:17:38,493 Optimization successful for Non-Twins - N = 4, alpha = 0.5, Objective = Difference: Objective Value = -2.784219
+2024-10-16 13:17:38,493   Vortex 1: A = 0.0000, phi = 5.3904, l = 0
+2024-10-16 13:17:38,493   Vortex 2: A = 0.5773, phi = 3.4078, l = 0
+2024-10-16 13:17:38,493   Vortex 3: A = 0.5774, phi = 3.4079, l = 0
+2024-10-16 13:17:38,493   Vortex 4: A = 0.5774, phi = 3.4078, l = 0
+2024-10-16 13:17:38,776 Running Twin Vortices Optimization for N = 5, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:38,863 Optimization successful for Twins - N = 5, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:38,863   Vortex 1: A = 0.4472, phi = 0.9858, l = 0
+2024-10-16 13:17:38,863   Vortex 2: A = 0.4472, phi = 0.9858, l = 0
+2024-10-16 13:17:38,863   Vortex 3: A = 0.4472, phi = 0.9858, l = 0
+2024-10-16 13:17:38,863   Vortex 4: A = 0.4472, phi = 0.9858, l = 0
+2024-10-16 13:17:38,863   Vortex 5: A = 0.4472, phi = 0.9858, l = 0
+2024-10-16 13:17:39,156 Running Non-Twin Vortices Optimization for N = 5, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:39,512 Optimization successful for Non-Twins - N = 5, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:39,512   Vortex 1: A = 0.4472, phi = 3.1824, l = 0
+2024-10-16 13:17:39,512   Vortex 2: A = 0.4472, phi = 3.9218, l = 0
+2024-10-16 13:17:39,513   Vortex 3: A = 0.4472, phi = 3.2878, l = 0
+2024-10-16 13:17:39,513   Vortex 4: A = 0.4472, phi = 2.0876, l = 0
+2024-10-16 13:17:39,513   Vortex 5: A = 0.4472, phi = 4.1558, l = 0
+2024-10-16 13:17:39,838 Running Twin Vortices Optimization for N = 5, alpha = 0.5, Objective = difference
+2024-10-16 13:17:39,908 Optimization successful for Twins - N = 5, alpha = 0.5, Objective = Difference: Objective Value = -4.640365
+2024-10-16 13:17:39,909   Vortex 1: A = 0.4472, phi = 5.9963, l = 0
+2024-10-16 13:17:39,909   Vortex 2: A = 0.4472, phi = 5.9963, l = 0
+2024-10-16 13:17:39,909   Vortex 3: A = 0.4472, phi = 5.9963, l = 0
+2024-10-16 13:17:39,909   Vortex 4: A = 0.4472, phi = 5.9963, l = 0
+2024-10-16 13:17:39,909   Vortex 5: A = 0.4472, phi = 5.9963, l = 0
+2024-10-16 13:17:40,142 Running Non-Twin Vortices Optimization for N = 5, alpha = 0.5, Objective = difference
+2024-10-16 13:17:43,136 Optimization successful for Non-Twins - N = 5, alpha = 0.5, Objective = Difference: Objective Value = -4.640364
+2024-10-16 13:17:43,136   Vortex 1: A = 0.4472, phi = 1.9220, l = 0
+2024-10-16 13:17:43,136   Vortex 2: A = 0.4472, phi = 1.9223, l = 0
+2024-10-16 13:17:43,136   Vortex 3: A = 0.4473, phi = 1.9222, l = 0
+2024-10-16 13:17:43,136   Vortex 4: A = 0.4472, phi = 1.9227, l = 0
+2024-10-16 13:17:43,137   Vortex 5: A = 0.4472, phi = 1.9220, l = 0
+2024-10-16 13:17:43,334 Running Twin Vortices Optimization for N = 6, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:43,409 Optimization successful for Twins - N = 6, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:43,409   Vortex 1: A = 0.4082, phi = 6.2296, l = 0
+2024-10-16 13:17:43,409   Vortex 2: A = 0.4082, phi = 6.2296, l = 0
+2024-10-16 13:17:43,409   Vortex 3: A = 0.4082, phi = 6.2296, l = 0
+2024-10-16 13:17:43,409   Vortex 4: A = 0.4082, phi = 6.2296, l = 0
+2024-10-16 13:17:43,409   Vortex 5: A = 0.4082, phi = 6.2296, l = 0
+2024-10-16 13:17:43,409   Vortex 6: A = 0.4082, phi = 6.2296, l = 0
+2024-10-16 13:17:43,615 Running Non-Twin Vortices Optimization for N = 6, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:43,970 Optimization successful for Non-Twins - N = 6, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:43,970   Vortex 1: A = 0.4082, phi = 6.2637, l = 0
+2024-10-16 13:17:43,970   Vortex 2: A = 0.4082, phi = 4.9494, l = 0
+2024-10-16 13:17:43,970   Vortex 3: A = 0.4082, phi = 1.3568, l = 0
+2024-10-16 13:17:43,970   Vortex 4: A = 0.4082, phi = 5.9250, l = 0
+2024-10-16 13:17:43,970   Vortex 5: A = 0.4082, phi = 2.1204, l = 0
+2024-10-16 13:17:43,970   Vortex 6: A = 0.4082, phi = 2.1776, l = 0
+2024-10-16 13:17:44,200 Running Twin Vortices Optimization for N = 6, alpha = 0.5, Objective = difference
+2024-10-16 13:17:44,286 Optimization successful for Twins - N = 6, alpha = 0.5, Objective = Difference: Objective Value = -5.568438
+2024-10-16 13:17:44,287   Vortex 1: A = 0.4082, phi = 4.4101, l = 0
+2024-10-16 13:17:44,287   Vortex 2: A = 0.4082, phi = 4.4101, l = 0
+2024-10-16 13:17:44,287   Vortex 3: A = 0.4082, phi = 4.4101, l = 0
+2024-10-16 13:17:44,287   Vortex 4: A = 0.4082, phi = 4.4101, l = 0
+2024-10-16 13:17:44,287   Vortex 5: A = 0.4082, phi = 4.4101, l = 0
+2024-10-16 13:17:44,287   Vortex 6: A = 0.4082, phi = 4.4101, l = 0
+2024-10-16 13:17:44,501 Running Non-Twin Vortices Optimization for N = 6, alpha = 0.5, Objective = difference
+2024-10-16 13:17:48,655 Optimization successful for Non-Twins - N = 6, alpha = 0.5, Objective = Difference: Objective Value = -3.712292
+2024-10-16 13:17:48,655   Vortex 1: A = 0.5000, phi = 5.1640, l = 0
+2024-10-16 13:17:48,655   Vortex 2: A = 0.5000, phi = 5.1641, l = 0
+2024-10-16 13:17:48,655   Vortex 3: A = 0.0000, phi = 2.4534, l = 0
+2024-10-16 13:17:48,655   Vortex 4: A = 0.5001, phi = 5.1644, l = 0
+2024-10-16 13:17:48,655   Vortex 5: A = 0.0000, phi = 2.5987, l = 0
+2024-10-16 13:17:48,655   Vortex 6: A = 0.4998, phi = 5.1643, l = 0
+2024-10-16 13:17:48,958 Running Twin Vortices Optimization for N = 7, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:49,045 Optimization successful for Twins - N = 7, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:49,045   Vortex 1: A = 0.3780, phi = 4.8547, l = 0
+2024-10-16 13:17:49,045   Vortex 2: A = 0.3780, phi = 4.8547, l = 0
+2024-10-16 13:17:49,045   Vortex 3: A = 0.3780, phi = 4.8547, l = 0
+2024-10-16 13:17:49,045   Vortex 4: A = 0.3780, phi = 4.8547, l = 0
+2024-10-16 13:17:49,045   Vortex 5: A = 0.3780, phi = 4.8547, l = 0
+2024-10-16 13:17:49,045   Vortex 6: A = 0.3780, phi = 4.8547, l = 0
+2024-10-16 13:17:49,045   Vortex 7: A = 0.3780, phi = 4.8547, l = 0
+2024-10-16 13:17:49,277 Running Non-Twin Vortices Optimization for N = 7, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:49,678 Optimization successful for Non-Twins - N = 7, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:49,678   Vortex 1: A = 0.3780, phi = 5.6680, l = 0
+2024-10-16 13:17:49,678   Vortex 2: A = 0.3780, phi = 0.3030, l = 0
+2024-10-16 13:17:49,678   Vortex 3: A = 0.3780, phi = 0.5501, l = 0
+2024-10-16 13:17:49,678   Vortex 4: A = 0.3780, phi = 3.3846, l = 0
+2024-10-16 13:17:49,678   Vortex 5: A = 0.3780, phi = 2.8000, l = 0
+2024-10-16 13:17:49,678   Vortex 6: A = 0.3780, phi = 0.5490, l = 0
+2024-10-16 13:17:49,679   Vortex 7: A = 0.3780, phi = 0.4351, l = 0
+2024-10-16 13:17:49,886 Running Twin Vortices Optimization for N = 7, alpha = 0.5, Objective = difference
+2024-10-16 13:17:49,959 Optimization successful for Twins - N = 7, alpha = 0.5, Objective = Difference: Objective Value = -6.496511
+2024-10-16 13:17:49,959   Vortex 1: A = 0.3780, phi = 1.7231, l = 0
+2024-10-16 13:17:49,959   Vortex 2: A = 0.3780, phi = 1.7231, l = 0
+2024-10-16 13:17:49,959   Vortex 3: A = 0.3780, phi = 1.7231, l = 0
+2024-10-16 13:17:49,959   Vortex 4: A = 0.3780, phi = 1.7231, l = 0
+2024-10-16 13:17:49,959   Vortex 5: A = 0.3780, phi = 1.7231, l = 0
+2024-10-16 13:17:49,959   Vortex 6: A = 0.3780, phi = 1.7231, l = 0
+2024-10-16 13:17:49,959   Vortex 7: A = 0.3780, phi = 1.7231, l = 0
+2024-10-16 13:17:50,167 Running Non-Twin Vortices Optimization for N = 7, alpha = 0.5, Objective = difference
+2024-10-16 13:17:58,665 Optimization successful for Non-Twins - N = 7, alpha = 0.5, Objective = Difference: Objective Value = -5.568438
+2024-10-16 13:17:58,665   Vortex 1: A = 0.4082, phi = 2.5192, l = 0
+2024-10-16 13:17:58,665   Vortex 2: A = 0.4082, phi = 2.5193, l = 0
+2024-10-16 13:17:58,665   Vortex 3: A = 0.0000, phi = 5.7514, l = 0
+2024-10-16 13:17:58,665   Vortex 4: A = 0.4083, phi = 2.5193, l = 0
+2024-10-16 13:17:58,665   Vortex 5: A = 0.4082, phi = 2.5192, l = 0
+2024-10-16 13:17:58,665   Vortex 6: A = 0.4082, phi = 2.5192, l = 0
+2024-10-16 13:17:58,665   Vortex 7: A = 0.4083, phi = 2.5190, l = 0
+2024-10-16 13:17:58,869 Running Twin Vortices Optimization for N = 8, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:58,960 Optimization successful for Twins - N = 8, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:58,960   Vortex 1: A = 0.3536, phi = 1.7236, l = 0
+2024-10-16 13:17:58,960   Vortex 2: A = 0.3536, phi = 1.7236, l = 0
+2024-10-16 13:17:58,960   Vortex 3: A = 0.3536, phi = 1.7236, l = 0
+2024-10-16 13:17:58,960   Vortex 4: A = 0.3536, phi = 1.7236, l = 0
+2024-10-16 13:17:58,960   Vortex 5: A = 0.3536, phi = 1.7236, l = 0
+2024-10-16 13:17:58,960   Vortex 6: A = 0.3536, phi = 1.7236, l = 0
+2024-10-16 13:17:58,960   Vortex 7: A = 0.3536, phi = 1.7236, l = 0
+2024-10-16 13:17:58,960   Vortex 8: A = 0.3536, phi = 1.7236, l = 0
+2024-10-16 13:17:59,166 Running Non-Twin Vortices Optimization for N = 8, alpha = 0.5, Objective = ratio
+2024-10-16 13:17:59,762 Optimization successful for Non-Twins - N = 8, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:17:59,762   Vortex 1: A = 0.3536, phi = 1.9621, l = 0
+2024-10-16 13:17:59,762   Vortex 2: A = 0.3536, phi = 2.5446, l = 0
+2024-10-16 13:17:59,762   Vortex 3: A = 0.3536, phi = 5.0750, l = 0
+2024-10-16 13:17:59,762   Vortex 4: A = 0.3536, phi = 4.1583, l = 0
+2024-10-16 13:17:59,762   Vortex 5: A = 0.3536, phi = 3.9404, l = 0
+2024-10-16 13:17:59,762   Vortex 6: A = 0.3536, phi = 5.7459, l = 0
+2024-10-16 13:17:59,762   Vortex 7: A = 0.3536, phi = 5.7615, l = 0
+2024-10-16 13:17:59,762   Vortex 8: A = 0.3536, phi = 1.3349, l = 0
+2024-10-16 13:17:59,990 Running Twin Vortices Optimization for N = 8, alpha = 0.5, Objective = difference
+2024-10-16 13:18:00,099 Optimization successful for Twins - N = 8, alpha = 0.5, Objective = Difference: Objective Value = -7.424583
+2024-10-16 13:18:00,099   Vortex 1: A = 0.3536, phi = 2.5958, l = 0
+2024-10-16 13:18:00,099   Vortex 2: A = 0.3536, phi = 2.5958, l = 0
+2024-10-16 13:18:00,099   Vortex 3: A = 0.3536, phi = 2.5958, l = 0
+2024-10-16 13:18:00,100   Vortex 4: A = 0.3536, phi = 2.5958, l = 0
+2024-10-16 13:18:00,100   Vortex 5: A = 0.3536, phi = 2.5958, l = 0
+2024-10-16 13:18:00,100   Vortex 6: A = 0.3536, phi = 2.5958, l = 0
+2024-10-16 13:18:00,100   Vortex 7: A = 0.3536, phi = 2.5958, l = 0
+2024-10-16 13:18:00,100   Vortex 8: A = 0.3536, phi = 2.5958, l = 0
+2024-10-16 13:18:00,323 Running Non-Twin Vortices Optimization for N = 8, alpha = 0.5, Objective = difference
+2024-10-16 13:18:13,231 Optimization successful for Non-Twins - N = 8, alpha = 0.5, Objective = Difference: Objective Value = -7.424583
+2024-10-16 13:18:13,231   Vortex 1: A = 0.3535, phi = 2.8157, l = 0
+2024-10-16 13:18:13,231   Vortex 2: A = 0.3536, phi = 2.8156, l = 0
+2024-10-16 13:18:13,231   Vortex 3: A = 0.3535, phi = 2.8160, l = 0
+2024-10-16 13:18:13,231   Vortex 4: A = 0.3536, phi = 2.8157, l = 0
+2024-10-16 13:18:13,231   Vortex 5: A = 0.3536, phi = 2.8158, l = 0
+2024-10-16 13:18:13,232   Vortex 6: A = 0.3536, phi = 2.8157, l = 0
+2024-10-16 13:18:13,232   Vortex 7: A = 0.3535, phi = 2.8157, l = 0
+2024-10-16 13:18:13,232   Vortex 8: A = 0.3536, phi = 2.8157, l = 0
+2024-10-16 13:18:13,587 Running Twin Vortices Optimization for N = 9, alpha = 0.5, Objective = ratio
+2024-10-16 13:18:13,680 Optimization successful for Twins - N = 9, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:18:13,680   Vortex 1: A = 0.3333, phi = 2.0770, l = 0
+2024-10-16 13:18:13,680   Vortex 2: A = 0.3333, phi = 2.0770, l = 0
+2024-10-16 13:18:13,680   Vortex 3: A = 0.3333, phi = 2.0770, l = 0
+2024-10-16 13:18:13,680   Vortex 4: A = 0.3333, phi = 2.0770, l = 0
+2024-10-16 13:18:13,680   Vortex 5: A = 0.3333, phi = 2.0770, l = 0
+2024-10-16 13:18:13,680   Vortex 6: A = 0.3333, phi = 2.0770, l = 0
+2024-10-16 13:18:13,680   Vortex 7: A = 0.3333, phi = 2.0770, l = 0
+2024-10-16 13:18:13,680   Vortex 8: A = 0.3333, phi = 2.0770, l = 0
+2024-10-16 13:18:13,680   Vortex 9: A = 0.3333, phi = 2.0770, l = 0
+2024-10-16 13:18:13,891 Running Non-Twin Vortices Optimization for N = 9, alpha = 0.5, Objective = ratio
+2024-10-16 13:18:14,570 Optimization successful for Non-Twins - N = 9, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:18:14,571   Vortex 1: A = 0.3333, phi = 2.4735, l = 0
+2024-10-16 13:18:14,571   Vortex 2: A = 0.3333, phi = 4.8965, l = 0
+2024-10-16 13:18:14,571   Vortex 3: A = 0.3333, phi = 2.2417, l = 0
+2024-10-16 13:18:14,571   Vortex 4: A = 0.3333, phi = 3.3988, l = 0
+2024-10-16 13:18:14,571   Vortex 5: A = 0.3333, phi = 5.5458, l = 0
+2024-10-16 13:18:14,571   Vortex 6: A = 0.3333, phi = 2.5573, l = 0
+2024-10-16 13:18:14,571   Vortex 7: A = 0.3333, phi = 4.7960, l = 0
+2024-10-16 13:18:14,571   Vortex 8: A = 0.3333, phi = 2.1465, l = 0
+2024-10-16 13:18:14,571   Vortex 9: A = 0.3333, phi = 2.1748, l = 0
+2024-10-16 13:18:14,800 Running Twin Vortices Optimization for N = 9, alpha = 0.5, Objective = difference
+2024-10-16 13:18:14,902 Optimization successful for Twins - N = 9, alpha = 0.5, Objective = Difference: Objective Value = -8.352656
+2024-10-16 13:18:14,902   Vortex 1: A = 0.3333, phi = 5.2191, l = 0
+2024-10-16 13:18:14,902   Vortex 2: A = 0.3333, phi = 5.2191, l = 0
+2024-10-16 13:18:14,902   Vortex 3: A = 0.3333, phi = 5.2191, l = 0
+2024-10-16 13:18:14,902   Vortex 4: A = 0.3333, phi = 5.2191, l = 0
+2024-10-16 13:18:14,902   Vortex 5: A = 0.3333, phi = 5.2191, l = 0
+2024-10-16 13:18:14,903   Vortex 6: A = 0.3333, phi = 5.2191, l = 0
+2024-10-16 13:18:14,903   Vortex 7: A = 0.3333, phi = 5.2191, l = 0
+2024-10-16 13:18:14,903   Vortex 8: A = 0.3333, phi = 5.2191, l = 0
+2024-10-16 13:18:14,903   Vortex 9: A = 0.3333, phi = 5.2191, l = 0
+2024-10-16 13:18:15,121 Running Non-Twin Vortices Optimization for N = 9, alpha = 0.5, Objective = difference
+2024-10-16 13:18:29,384 Optimization successful for Non-Twins - N = 9, alpha = 0.5, Objective = Difference: Objective Value = -7.424584
+2024-10-16 13:18:29,384   Vortex 1: A = 0.3536, phi = 6.2832, l = 0
+2024-10-16 13:18:29,384   Vortex 2: A = 0.3535, phi = 0.0000, l = 0
+2024-10-16 13:18:29,384   Vortex 3: A = 0.3536, phi = 6.2832, l = 0
+2024-10-16 13:18:29,384   Vortex 4: A = 0.3535, phi = 6.2832, l = 0
+2024-10-16 13:18:29,384   Vortex 5: A = 0.0000, phi = 3.3857, l = 0
+2024-10-16 13:18:29,384   Vortex 6: A = 0.3536, phi = 0.0000, l = 0
+2024-10-16 13:18:29,384   Vortex 7: A = 0.3536, phi = 6.2832, l = 0
+2024-10-16 13:18:29,384   Vortex 8: A = 0.3536, phi = 6.2832, l = 0
+2024-10-16 13:18:29,384   Vortex 9: A = 0.3536, phi = 6.2832, l = 0
+2024-10-16 13:18:29,626 Running Twin Vortices Optimization for N = 10, alpha = 0.5, Objective = ratio
+2024-10-16 13:18:29,758 Optimization successful for Twins - N = 10, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:18:29,758   Vortex 1: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,758   Vortex 2: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,758   Vortex 3: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,759   Vortex 4: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,759   Vortex 5: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,759   Vortex 6: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,759   Vortex 7: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,759   Vortex 8: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,759   Vortex 9: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,759   Vortex 10: A = 0.3162, phi = 3.3771, l = 0
+2024-10-16 13:18:29,986 Running Non-Twin Vortices Optimization for N = 10, alpha = 0.5, Objective = ratio
+2024-10-16 13:18:30,901 Optimization successful for Non-Twins - N = 10, alpha = 0.5, Objective = Ratio: Objective Value = -13.902971
+2024-10-16 13:18:30,902   Vortex 1: A = 0.3162, phi = 2.8143, l = 0
+2024-10-16 13:18:30,902   Vortex 2: A = 0.3162, phi = 5.0886, l = 0
+2024-10-16 13:18:30,902   Vortex 3: A = 0.3162, phi = 4.7258, l = 0
+2024-10-16 13:18:30,902   Vortex 4: A = 0.3162, phi = 2.5631, l = 0
+2024-10-16 13:18:30,902   Vortex 5: A = 0.3162, phi = 2.7396, l = 0
+2024-10-16 13:18:30,902   Vortex 6: A = 0.3162, phi = 4.6770, l = 0
+2024-10-16 13:18:30,902   Vortex 7: A = 0.3162, phi = 4.1020, l = 0
+2024-10-16 13:18:30,902   Vortex 8: A = 0.3162, phi = 3.6090, l = 0
+2024-10-16 13:18:30,902   Vortex 9: A = 0.3162, phi = 3.9770, l = 0
+2024-10-16 13:18:30,902   Vortex 10: A = 0.3162, phi = 5.8603, l = 0
+2024-10-16 13:18:31,115 Running Twin Vortices Optimization for N = 10, alpha = 0.5, Objective = difference
+2024-10-16 13:18:31,224 Optimization successful for Twins - N = 10, alpha = 0.5, Objective = Difference: Objective Value = -9.280729
+2024-10-16 13:18:31,224   Vortex 1: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,224   Vortex 2: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,224   Vortex 3: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,224   Vortex 4: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,224   Vortex 5: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,224   Vortex 6: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,224   Vortex 7: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,224   Vortex 8: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,224   Vortex 9: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,224   Vortex 10: A = 0.3162, phi = 1.0642, l = 0
+2024-10-16 13:18:31,435 Running Non-Twin Vortices Optimization for N = 10, alpha = 0.5, Objective = difference
+2024-10-16 13:18:48,219 Optimization successful for Non-Twins - N = 10, alpha = 0.5, Objective = Difference: Objective Value = -7.424583
+2024-10-16 13:18:48,219   Vortex 1: A = 0.3536, phi = 6.2832, l = 0
+2024-10-16 13:18:48,219   Vortex 2: A = 0.0000, phi = 3.8679, l = 0
+2024-10-16 13:18:48,219   Vortex 3: A = 0.3536, phi = 6.2832, l = 0
+2024-10-16 13:18:48,219   Vortex 4: A = 0.3536, phi = 0.0000, l = 0
+2024-10-16 13:18:48,219   Vortex 5: A = 0.3536, phi = 0.0000, l = 0
+2024-10-16 13:18:48,219   Vortex 6: A = 0.3536, phi = 6.2832, l = 0
+2024-10-16 13:18:48,219   Vortex 7: A = 0.3536, phi = 0.0000, l = 0
+2024-10-16 13:18:48,219   Vortex 8: A = 0.3536, phi = 0.0000, l = 0
+2024-10-16 13:18:48,219   Vortex 9: A = 0.0000, phi = 3.8616, l = 0
+2024-10-16 13:18:48,219   Vortex 10: A = 0.3536, phi = 0.0000, l = 0
+2024-10-16 13:18:48,581 Running Twin Vortices Optimization for N = 2, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:48,604 Optimization successful for Twins - N = 2, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:18:48,604   Vortex 1: A = 0.7071, phi = 0.3386, l = 0
+2024-10-16 13:18:48,604   Vortex 2: A = 0.7071, phi = 0.3386, l = 0
+2024-10-16 13:18:48,795 Running Non-Twin Vortices Optimization for N = 2, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:48,932 Optimization successful for Non-Twins - N = 2, alpha = 1.0, Objective = Ratio: Objective Value = -66.125994
+2024-10-16 13:18:48,933   Vortex 1: A = 0.7071, phi = 4.2411, l = 0
+2024-10-16 13:18:48,933   Vortex 2: A = 0.7071, phi = 1.1100, l = 0
+2024-10-16 13:18:49,130 Running Twin Vortices Optimization for N = 2, alpha = 1.0, Objective = difference
+2024-10-16 13:18:49,155 Optimization successful for Twins - N = 2, alpha = 1.0, Objective = Difference: Objective Value = -1.969755
+2024-10-16 13:18:49,155   Vortex 1: A = 0.7071, phi = 5.5074, l = 0
+2024-10-16 13:18:49,155   Vortex 2: A = 0.7071, phi = 5.5074, l = 0
+2024-10-16 13:18:49,347 Running Non-Twin Vortices Optimization for N = 2, alpha = 1.0, Objective = difference
+2024-10-16 13:18:49,557 Optimization successful for Non-Twins - N = 2, alpha = 1.0, Objective = Difference: Objective Value = -1.969755
+2024-10-16 13:18:49,557   Vortex 1: A = 0.7071, phi = 4.0064, l = 0
+2024-10-16 13:18:49,557   Vortex 2: A = 0.7071, phi = 4.0064, l = 0
+2024-10-16 13:18:49,750 Running Twin Vortices Optimization for N = 3, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:49,796 Optimization successful for Twins - N = 3, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:18:49,796   Vortex 1: A = 0.5774, phi = 5.9409, l = 0
+2024-10-16 13:18:49,796   Vortex 2: A = 0.5774, phi = 5.9409, l = 0
+2024-10-16 13:18:49,796   Vortex 3: A = 0.5774, phi = 5.9409, l = 0
+2024-10-16 13:18:49,993 Running Non-Twin Vortices Optimization for N = 3, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:50,099 Optimization successful for Non-Twins - N = 3, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:18:50,099   Vortex 1: A = 0.5774, phi = 0.0138, l = 0
+2024-10-16 13:18:50,099   Vortex 2: A = 0.5774, phi = 0.6254, l = 0
+2024-10-16 13:18:50,099   Vortex 3: A = 0.5774, phi = 5.9330, l = 0
+2024-10-16 13:18:50,295 Running Twin Vortices Optimization for N = 3, alpha = 1.0, Objective = difference
+2024-10-16 13:18:50,339 Optimization successful for Twins - N = 3, alpha = 1.0, Objective = Difference: Objective Value = -2.954632
+2024-10-16 13:18:50,339   Vortex 1: A = 0.5774, phi = 1.6419, l = 0
+2024-10-16 13:18:50,339   Vortex 2: A = 0.5774, phi = 1.6419, l = 0
+2024-10-16 13:18:50,339   Vortex 3: A = 0.5774, phi = 1.6419, l = 0
+2024-10-16 13:18:50,534 Running Non-Twin Vortices Optimization for N = 3, alpha = 1.0, Objective = difference
+2024-10-16 13:18:51,286 Optimization successful for Non-Twins - N = 3, alpha = 1.0, Objective = Difference: Objective Value = -1.969755
+2024-10-16 13:18:51,287   Vortex 1: A = 0.7071, phi = 1.2150, l = 0
+2024-10-16 13:18:51,287   Vortex 2: A = 0.7071, phi = 1.2151, l = 0
+2024-10-16 13:18:51,287   Vortex 3: A = 0.0000, phi = 4.7565, l = 0
+2024-10-16 13:18:51,481 Running Twin Vortices Optimization for N = 4, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:51,538 Optimization successful for Twins - N = 4, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:18:51,538   Vortex 1: A = 0.5000, phi = 4.8516, l = 0
+2024-10-16 13:18:51,538   Vortex 2: A = 0.5000, phi = 4.8516, l = 0
+2024-10-16 13:18:51,538   Vortex 3: A = 0.5000, phi = 4.8516, l = 0
+2024-10-16 13:18:51,538   Vortex 4: A = 0.5000, phi = 4.8516, l = 0
+2024-10-16 13:18:51,738 Running Non-Twin Vortices Optimization for N = 4, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:51,914 Optimization successful for Non-Twins - N = 4, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:18:51,914   Vortex 1: A = 0.5000, phi = 3.7573, l = 0
+2024-10-16 13:18:51,914   Vortex 2: A = 0.5000, phi = 0.3893, l = 0
+2024-10-16 13:18:51,914   Vortex 3: A = 0.5000, phi = 3.7357, l = 0
+2024-10-16 13:18:51,914   Vortex 4: A = 0.5000, phi = 4.8843, l = 0
+2024-10-16 13:18:52,114 Running Twin Vortices Optimization for N = 4, alpha = 1.0, Objective = difference
+2024-10-16 13:18:52,164 Optimization successful for Twins - N = 4, alpha = 1.0, Objective = Difference: Objective Value = -3.939509
+2024-10-16 13:18:52,164   Vortex 1: A = 0.5000, phi = 0.8057, l = 0
+2024-10-16 13:18:52,164   Vortex 2: A = 0.5000, phi = 0.8057, l = 0
+2024-10-16 13:18:52,164   Vortex 3: A = 0.5000, phi = 0.8057, l = 0
+2024-10-16 13:18:52,164   Vortex 4: A = 0.5000, phi = 0.8057, l = 0
+2024-10-16 13:18:52,551 Running Non-Twin Vortices Optimization for N = 4, alpha = 1.0, Objective = difference
+2024-10-16 13:18:54,236 Optimization successful for Non-Twins - N = 4, alpha = 1.0, Objective = Difference: Objective Value = -2.954632
+2024-10-16 13:18:54,237   Vortex 1: A = 0.5773, phi = 4.8342, l = 0
+2024-10-16 13:18:54,237   Vortex 2: A = 0.5774, phi = 4.8342, l = 0
+2024-10-16 13:18:54,237   Vortex 3: A = 0.5774, phi = 4.8342, l = 0
+2024-10-16 13:18:54,237   Vortex 4: A = 0.0000, phi = 1.6354, l = 0
+2024-10-16 13:18:54,433 Running Twin Vortices Optimization for N = 5, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:54,484 Optimization successful for Twins - N = 5, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:18:54,484   Vortex 1: A = 0.4472, phi = 1.7629, l = 0
+2024-10-16 13:18:54,484   Vortex 2: A = 0.4472, phi = 1.7629, l = 0
+2024-10-16 13:18:54,485   Vortex 3: A = 0.4472, phi = 1.7629, l = 0
+2024-10-16 13:18:54,485   Vortex 4: A = 0.4472, phi = 1.7629, l = 0
+2024-10-16 13:18:54,485   Vortex 5: A = 0.4472, phi = 1.7629, l = 0
+2024-10-16 13:18:54,680 Running Non-Twin Vortices Optimization for N = 5, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:54,885 Optimization successful for Non-Twins - N = 5, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:18:54,885   Vortex 1: A = 0.4472, phi = 3.6899, l = 0
+2024-10-16 13:18:54,885   Vortex 2: A = 0.4472, phi = 3.8779, l = 0
+2024-10-16 13:18:54,885   Vortex 3: A = 0.4472, phi = 0.2407, l = 0
+2024-10-16 13:18:54,885   Vortex 4: A = 0.4472, phi = 1.5919, l = 0
+2024-10-16 13:18:54,885   Vortex 5: A = 0.4472, phi = 0.0762, l = 0
+2024-10-16 13:18:55,080 Running Twin Vortices Optimization for N = 5, alpha = 1.0, Objective = difference
+2024-10-16 13:18:55,139 Optimization successful for Twins - N = 5, alpha = 1.0, Objective = Difference: Objective Value = -4.924387
+2024-10-16 13:18:55,139   Vortex 1: A = 0.4472, phi = 4.1867, l = 0
+2024-10-16 13:18:55,139   Vortex 2: A = 0.4472, phi = 4.1867, l = 0
+2024-10-16 13:18:55,139   Vortex 3: A = 0.4472, phi = 4.1867, l = 0
+2024-10-16 13:18:55,139   Vortex 4: A = 0.4472, phi = 4.1867, l = 0
+2024-10-16 13:18:55,139   Vortex 5: A = 0.4472, phi = 4.1867, l = 0
+2024-10-16 13:18:55,339 Running Non-Twin Vortices Optimization for N = 5, alpha = 1.0, Objective = difference
+2024-10-16 13:18:58,166 Optimization successful for Non-Twins - N = 5, alpha = 1.0, Objective = Difference: Objective Value = -3.939510
+2024-10-16 13:18:58,166   Vortex 1: A = 0.5000, phi = 0.0000, l = 0
+2024-10-16 13:18:58,166   Vortex 2: A = 0.0000, phi = 2.9560, l = 0
+2024-10-16 13:18:58,166   Vortex 3: A = 0.5000, phi = 6.2832, l = 0
+2024-10-16 13:18:58,166   Vortex 4: A = 0.5000, phi = 0.0000, l = 0
+2024-10-16 13:18:58,167   Vortex 5: A = 0.5000, phi = 6.2832, l = 0
+2024-10-16 13:18:58,364 Running Twin Vortices Optimization for N = 6, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:58,433 Optimization successful for Twins - N = 6, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:18:58,433   Vortex 1: A = 0.4082, phi = 0.4130, l = 0
+2024-10-16 13:18:58,433   Vortex 2: A = 0.4082, phi = 0.4130, l = 0
+2024-10-16 13:18:58,433   Vortex 3: A = 0.4082, phi = 0.4130, l = 0
+2024-10-16 13:18:58,433   Vortex 4: A = 0.4082, phi = 0.4130, l = 0
+2024-10-16 13:18:58,433   Vortex 5: A = 0.4082, phi = 0.4130, l = 0
+2024-10-16 13:18:58,433   Vortex 6: A = 0.4082, phi = 0.4130, l = 0
+2024-10-16 13:18:58,634 Running Non-Twin Vortices Optimization for N = 6, alpha = 1.0, Objective = ratio
+2024-10-16 13:18:58,975 Optimization successful for Non-Twins - N = 6, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:18:58,975   Vortex 1: A = 0.4082, phi = 1.8072, l = 0
+2024-10-16 13:18:58,975   Vortex 2: A = 0.4082, phi = 0.6773, l = 0
+2024-10-16 13:18:58,975   Vortex 3: A = 0.4082, phi = 1.7016, l = 0
+2024-10-16 13:18:58,975   Vortex 4: A = 0.4082, phi = 4.4259, l = 0
+2024-10-16 13:18:58,975   Vortex 5: A = 0.4082, phi = 1.2063, l = 0
+2024-10-16 13:18:58,975   Vortex 6: A = 0.4082, phi = 4.1586, l = 0
+2024-10-16 13:18:59,176 Running Twin Vortices Optimization for N = 6, alpha = 1.0, Objective = difference
+2024-10-16 13:18:59,254 Optimization successful for Twins - N = 6, alpha = 1.0, Objective = Difference: Objective Value = -5.909264
+2024-10-16 13:18:59,254   Vortex 1: A = 0.4082, phi = 4.4284, l = 0
+2024-10-16 13:18:59,254   Vortex 2: A = 0.4082, phi = 4.4284, l = 0
+2024-10-16 13:18:59,254   Vortex 3: A = 0.4082, phi = 4.4284, l = 0
+2024-10-16 13:18:59,254   Vortex 4: A = 0.4082, phi = 4.4284, l = 0
+2024-10-16 13:18:59,254   Vortex 5: A = 0.4082, phi = 4.4284, l = 0
+2024-10-16 13:18:59,254   Vortex 6: A = 0.4082, phi = 4.4284, l = 0
+2024-10-16 13:18:59,459 Running Non-Twin Vortices Optimization for N = 6, alpha = 1.0, Objective = difference
+2024-10-16 13:19:03,567 Optimization successful for Non-Twins - N = 6, alpha = 1.0, Objective = Difference: Objective Value = -5.909264
+2024-10-16 13:19:03,567   Vortex 1: A = 0.4082, phi = 1.9883, l = 0
+2024-10-16 13:19:03,567   Vortex 2: A = 0.4083, phi = 1.9882, l = 0
+2024-10-16 13:19:03,567   Vortex 3: A = 0.4082, phi = 1.9882, l = 0
+2024-10-16 13:19:03,567   Vortex 4: A = 0.4083, phi = 1.9882, l = 0
+2024-10-16 13:19:03,567   Vortex 5: A = 0.4083, phi = 1.9882, l = 0
+2024-10-16 13:19:03,567   Vortex 6: A = 0.4082, phi = 1.9881, l = 0
+2024-10-16 13:19:03,769 Running Twin Vortices Optimization for N = 7, alpha = 1.0, Objective = ratio
+2024-10-16 13:19:03,849 Optimization successful for Twins - N = 7, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:19:03,849   Vortex 1: A = 0.3780, phi = 1.5111, l = 0
+2024-10-16 13:19:03,849   Vortex 2: A = 0.3780, phi = 1.5111, l = 0
+2024-10-16 13:19:03,849   Vortex 3: A = 0.3780, phi = 1.5111, l = 0
+2024-10-16 13:19:03,849   Vortex 4: A = 0.3780, phi = 1.5111, l = 0
+2024-10-16 13:19:03,849   Vortex 5: A = 0.3780, phi = 1.5111, l = 0
+2024-10-16 13:19:03,849   Vortex 6: A = 0.3780, phi = 1.5111, l = 0
+2024-10-16 13:19:03,849   Vortex 7: A = 0.3780, phi = 1.5111, l = 0
+2024-10-16 13:19:04,054 Running Non-Twin Vortices Optimization for N = 7, alpha = 1.0, Objective = ratio
+2024-10-16 13:19:04,515 Optimization successful for Non-Twins - N = 7, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:19:04,515   Vortex 1: A = 0.3780, phi = 2.9711, l = 0
+2024-10-16 13:19:04,515   Vortex 2: A = 0.3780, phi = 0.8486, l = 0
+2024-10-16 13:19:04,515   Vortex 3: A = 0.3780, phi = 4.0499, l = 0
+2024-10-16 13:19:04,515   Vortex 4: A = 0.3780, phi = 5.0406, l = 0
+2024-10-16 13:19:04,515   Vortex 5: A = 0.3780, phi = 5.4428, l = 0
+2024-10-16 13:19:04,516   Vortex 6: A = 0.3780, phi = 5.0003, l = 0
+2024-10-16 13:19:04,516   Vortex 7: A = 0.3780, phi = 4.9194, l = 0
+2024-10-16 13:19:04,721 Running Twin Vortices Optimization for N = 7, alpha = 1.0, Objective = difference
+2024-10-16 13:19:04,803 Optimization successful for Twins - N = 7, alpha = 1.0, Objective = Difference: Objective Value = -6.894142
+2024-10-16 13:19:04,803   Vortex 1: A = 0.3780, phi = 2.2352, l = 0
+2024-10-16 13:19:04,803   Vortex 2: A = 0.3780, phi = 2.2352, l = 0
+2024-10-16 13:19:04,803   Vortex 3: A = 0.3780, phi = 2.2352, l = 0
+2024-10-16 13:19:04,803   Vortex 4: A = 0.3780, phi = 2.2352, l = 0
+2024-10-16 13:19:04,803   Vortex 5: A = 0.3780, phi = 2.2352, l = 0
+2024-10-16 13:19:04,803   Vortex 6: A = 0.3780, phi = 2.2352, l = 0
+2024-10-16 13:19:04,803   Vortex 7: A = 0.3780, phi = 2.2352, l = 0
+2024-10-16 13:19:05,007 Running Non-Twin Vortices Optimization for N = 7, alpha = 1.0, Objective = difference
+2024-10-16 13:19:14,331 Optimization successful for Non-Twins - N = 7, alpha = 1.0, Objective = Difference: Objective Value = -6.894142
+2024-10-16 13:19:14,331   Vortex 1: A = 0.3780, phi = 4.5128, l = 0
+2024-10-16 13:19:14,331   Vortex 2: A = 0.3780, phi = 4.5128, l = 0
+2024-10-16 13:19:14,331   Vortex 3: A = 0.3780, phi = 4.5128, l = 0
+2024-10-16 13:19:14,331   Vortex 4: A = 0.3779, phi = 4.5128, l = 0
+2024-10-16 13:19:14,331   Vortex 5: A = 0.3780, phi = 4.5129, l = 0
+2024-10-16 13:19:14,331   Vortex 6: A = 0.3779, phi = 4.5129, l = 0
+2024-10-16 13:19:14,332   Vortex 7: A = 0.3780, phi = 4.5127, l = 0
+2024-10-16 13:19:14,780 Running Twin Vortices Optimization for N = 8, alpha = 1.0, Objective = ratio
+2024-10-16 13:19:14,867 Optimization successful for Twins - N = 8, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:19:14,867   Vortex 1: A = 0.3536, phi = 6.1179, l = 0
+2024-10-16 13:19:14,867   Vortex 2: A = 0.3536, phi = 6.1179, l = 0
+2024-10-16 13:19:14,867   Vortex 3: A = 0.3536, phi = 6.1179, l = 0
+2024-10-16 13:19:14,867   Vortex 4: A = 0.3536, phi = 6.1179, l = 0
+2024-10-16 13:19:14,868   Vortex 5: A = 0.3536, phi = 6.1179, l = 0
+2024-10-16 13:19:14,868   Vortex 6: A = 0.3536, phi = 6.1179, l = 0
+2024-10-16 13:19:14,868   Vortex 7: A = 0.3536, phi = 6.1179, l = 0
+2024-10-16 13:19:14,868   Vortex 8: A = 0.3536, phi = 6.1179, l = 0
+2024-10-16 13:19:15,075 Running Non-Twin Vortices Optimization for N = 8, alpha = 1.0, Objective = ratio
+2024-10-16 13:19:15,564 Optimization successful for Non-Twins - N = 8, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:19:15,564   Vortex 1: A = 0.3536, phi = 1.2836, l = 0
+2024-10-16 13:19:15,564   Vortex 2: A = 0.3536, phi = 0.3689, l = 0
+2024-10-16 13:19:15,564   Vortex 3: A = 0.3536, phi = 5.8114, l = 0
+2024-10-16 13:19:15,564   Vortex 4: A = 0.3536, phi = 1.6000, l = 0
+2024-10-16 13:19:15,564   Vortex 5: A = 0.3536, phi = 5.9378, l = 0
+2024-10-16 13:19:15,564   Vortex 6: A = 0.3536, phi = 4.7466, l = 0
+2024-10-16 13:19:15,564   Vortex 7: A = 0.3536, phi = 0.5064, l = 0
+2024-10-16 13:19:15,564   Vortex 8: A = 0.3536, phi = 5.5032, l = 0
+2024-10-16 13:19:15,767 Running Twin Vortices Optimization for N = 8, alpha = 1.0, Objective = difference
+2024-10-16 13:19:15,841 Optimization successful for Twins - N = 8, alpha = 1.0, Objective = Difference: Objective Value = -7.879019
+2024-10-16 13:19:15,841   Vortex 1: A = 0.3536, phi = 0.4402, l = 0
+2024-10-16 13:19:15,842   Vortex 2: A = 0.3536, phi = 0.4402, l = 0
+2024-10-16 13:19:15,842   Vortex 3: A = 0.3536, phi = 0.4402, l = 0
+2024-10-16 13:19:15,842   Vortex 4: A = 0.3536, phi = 0.4402, l = 0
+2024-10-16 13:19:15,842   Vortex 5: A = 0.3536, phi = 0.4402, l = 0
+2024-10-16 13:19:15,842   Vortex 6: A = 0.3536, phi = 0.4402, l = 0
+2024-10-16 13:19:15,842   Vortex 7: A = 0.3536, phi = 0.4402, l = 0
+2024-10-16 13:19:15,842   Vortex 8: A = 0.3536, phi = 0.4402, l = 0
+2024-10-16 13:19:16,049 Running Non-Twin Vortices Optimization for N = 8, alpha = 1.0, Objective = difference
+2024-10-16 13:19:27,238 Optimization successful for Non-Twins - N = 8, alpha = 1.0, Objective = Difference: Objective Value = -7.879019
+2024-10-16 13:19:27,238   Vortex 1: A = 0.3535, phi = 4.0978, l = 0
+2024-10-16 13:19:27,238   Vortex 2: A = 0.3535, phi = 4.0977, l = 0
+2024-10-16 13:19:27,238   Vortex 3: A = 0.3536, phi = 4.0978, l = 0
+2024-10-16 13:19:27,238   Vortex 4: A = 0.3535, phi = 4.0977, l = 0
+2024-10-16 13:19:27,238   Vortex 5: A = 0.3536, phi = 4.0978, l = 0
+2024-10-16 13:19:27,238   Vortex 6: A = 0.3536, phi = 4.0977, l = 0
+2024-10-16 13:19:27,238   Vortex 7: A = 0.3536, phi = 4.0977, l = 0
+2024-10-16 13:19:27,238   Vortex 8: A = 0.3536, phi = 4.0977, l = 0
+2024-10-16 13:19:27,440 Running Twin Vortices Optimization for N = 9, alpha = 1.0, Objective = ratio
+2024-10-16 13:19:27,537 Optimization successful for Twins - N = 9, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:19:27,537   Vortex 1: A = 0.3333, phi = 3.3758, l = 0
+2024-10-16 13:19:27,537   Vortex 2: A = 0.3333, phi = 3.3758, l = 0
+2024-10-16 13:19:27,537   Vortex 3: A = 0.3333, phi = 3.3758, l = 0
+2024-10-16 13:19:27,537   Vortex 4: A = 0.3333, phi = 3.3758, l = 0
+2024-10-16 13:19:27,537   Vortex 5: A = 0.3333, phi = 3.3758, l = 0
+2024-10-16 13:19:27,537   Vortex 6: A = 0.3333, phi = 3.3758, l = 0
+2024-10-16 13:19:27,537   Vortex 7: A = 0.3333, phi = 3.3758, l = 0
+2024-10-16 13:19:27,537   Vortex 8: A = 0.3333, phi = 3.3758, l = 0
+2024-10-16 13:19:27,537   Vortex 9: A = 0.3333, phi = 3.3758, l = 0
+2024-10-16 13:19:27,744 Running Non-Twin Vortices Optimization for N = 9, alpha = 1.0, Objective = ratio
+2024-10-16 13:19:28,367 Optimization successful for Non-Twins - N = 9, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:19:28,367   Vortex 1: A = 0.3333, phi = 0.3698, l = 0
+2024-10-16 13:19:28,367   Vortex 2: A = 0.3333, phi = 1.0860, l = 0
+2024-10-16 13:19:28,367   Vortex 3: A = 0.3333, phi = 2.6037, l = 0
+2024-10-16 13:19:28,367   Vortex 4: A = 0.3333, phi = 4.4731, l = 0
+2024-10-16 13:19:28,367   Vortex 5: A = 0.3333, phi = 3.5367, l = 0
+2024-10-16 13:19:28,367   Vortex 6: A = 0.3333, phi = 3.6631, l = 0
+2024-10-16 13:19:28,368   Vortex 7: A = 0.3333, phi = 3.5272, l = 0
+2024-10-16 13:19:28,368   Vortex 8: A = 0.3333, phi = 5.5042, l = 0
+2024-10-16 13:19:28,368   Vortex 9: A = 0.3333, phi = 4.7430, l = 0
+2024-10-16 13:19:28,567 Running Twin Vortices Optimization for N = 9, alpha = 1.0, Objective = difference
+2024-10-16 13:19:28,668 Optimization successful for Twins - N = 9, alpha = 1.0, Objective = Difference: Objective Value = -8.863896
+2024-10-16 13:19:28,668   Vortex 1: A = 0.3333, phi = 6.2068, l = 0
+2024-10-16 13:19:28,668   Vortex 2: A = 0.3333, phi = 6.2068, l = 0
+2024-10-16 13:19:28,668   Vortex 3: A = 0.3333, phi = 6.2068, l = 0
+2024-10-16 13:19:28,668   Vortex 4: A = 0.3333, phi = 6.2068, l = 0
+2024-10-16 13:19:28,668   Vortex 5: A = 0.3333, phi = 6.2068, l = 0
+2024-10-16 13:19:28,668   Vortex 6: A = 0.3333, phi = 6.2068, l = 0
+2024-10-16 13:19:28,668   Vortex 7: A = 0.3333, phi = 6.2068, l = 0
+2024-10-16 13:19:28,668   Vortex 8: A = 0.3333, phi = 6.2068, l = 0
+2024-10-16 13:19:28,668   Vortex 9: A = 0.3333, phi = 6.2068, l = 0
+2024-10-16 13:19:28,875 Running Non-Twin Vortices Optimization for N = 9, alpha = 1.0, Objective = difference
+2024-10-16 13:19:44,303 Optimization successful for Non-Twins - N = 9, alpha = 1.0, Objective = Difference: Objective Value = -8.863896
+2024-10-16 13:19:44,304   Vortex 1: A = 0.3333, phi = 6.2830, l = 0
+2024-10-16 13:19:44,304   Vortex 2: A = 0.3333, phi = 6.2832, l = 0
+2024-10-16 13:19:44,304   Vortex 3: A = 0.3333, phi = 0.0000, l = 0
+2024-10-16 13:19:44,304   Vortex 4: A = 0.3333, phi = 6.2830, l = 0
+2024-10-16 13:19:44,304   Vortex 5: A = 0.3333, phi = 6.2831, l = 0
+2024-10-16 13:19:44,304   Vortex 6: A = 0.3333, phi = 6.2830, l = 0
+2024-10-16 13:19:44,304   Vortex 7: A = 0.3333, phi = 6.2832, l = 0
+2024-10-16 13:19:44,304   Vortex 8: A = 0.3333, phi = 6.2831, l = 0
+2024-10-16 13:19:44,304   Vortex 9: A = 0.3333, phi = 6.2831, l = 0
+2024-10-16 13:19:44,504 Running Twin Vortices Optimization for N = 10, alpha = 1.0, Objective = ratio
+2024-10-16 13:19:44,622 Optimization successful for Twins - N = 10, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:19:44,622   Vortex 1: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,622   Vortex 2: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,622   Vortex 3: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,622   Vortex 4: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,622   Vortex 5: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,622   Vortex 6: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,622   Vortex 7: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,622   Vortex 8: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,622   Vortex 9: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,622   Vortex 10: A = 0.3162, phi = 3.6462, l = 0
+2024-10-16 13:19:44,829 Running Non-Twin Vortices Optimization for N = 10, alpha = 1.0, Objective = ratio
+2024-10-16 13:19:45,676 Optimization successful for Non-Twins - N = 10, alpha = 1.0, Objective = Ratio: Objective Value = -66.126074
+2024-10-16 13:19:45,677   Vortex 1: A = 0.3162, phi = 6.2230, l = 0
+2024-10-16 13:19:45,677   Vortex 2: A = 0.3162, phi = 3.3965, l = 0
+2024-10-16 13:19:45,677   Vortex 3: A = 0.3162, phi = 6.0839, l = 0
+2024-10-16 13:19:45,677   Vortex 4: A = 0.3162, phi = 5.7701, l = 0
+2024-10-16 13:19:45,677   Vortex 5: A = 0.3162, phi = 3.2607, l = 0
+2024-10-16 13:19:45,677   Vortex 6: A = 0.3162, phi = 0.9046, l = 0
+2024-10-16 13:19:45,677   Vortex 7: A = 0.3162, phi = 1.1425, l = 0
+2024-10-16 13:19:45,677   Vortex 8: A = 0.3162, phi = 1.3077, l = 0
+2024-10-16 13:19:45,677   Vortex 9: A = 0.3162, phi = 6.0293, l = 0
+2024-10-16 13:19:45,677   Vortex 10: A = 0.3162, phi = 0.2360, l = 0
+2024-10-16 13:19:45,881 Running Twin Vortices Optimization for N = 10, alpha = 1.0, Objective = difference
+2024-10-16 13:19:45,996 Optimization successful for Twins - N = 10, alpha = 1.0, Objective = Difference: Objective Value = -9.848774
+2024-10-16 13:19:45,996   Vortex 1: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:45,996   Vortex 2: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:45,996   Vortex 3: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:45,996   Vortex 4: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:45,996   Vortex 5: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:45,996   Vortex 6: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:45,996   Vortex 7: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:45,997   Vortex 8: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:45,997   Vortex 9: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:45,997   Vortex 10: A = 0.3162, phi = 6.0579, l = 0
+2024-10-16 13:19:46,203 Running Non-Twin Vortices Optimization for N = 10, alpha = 1.0, Objective = difference
+2024-10-16 13:20:04,933 Optimization successful for Non-Twins - N = 10, alpha = 1.0, Objective = Difference: Objective Value = -9.848775
+2024-10-16 13:20:04,933   Vortex 1: A = 0.3163, phi = 2.7077, l = 0
+2024-10-16 13:20:04,933   Vortex 2: A = 0.3162, phi = 2.7077, l = 0
+2024-10-16 13:20:04,933   Vortex 3: A = 0.3162, phi = 2.7077, l = 0
+2024-10-16 13:20:04,933   Vortex 4: A = 0.3163, phi = 2.7078, l = 0
+2024-10-16 13:20:04,933   Vortex 5: A = 0.3163, phi = 2.7078, l = 0
+2024-10-16 13:20:04,933   Vortex 6: A = 0.3162, phi = 2.7078, l = 0
+2024-10-16 13:20:04,933   Vortex 7: A = 0.3162, phi = 2.7078, l = 0
+2024-10-16 13:20:04,933   Vortex 8: A = 0.3162, phi = 2.7078, l = 0
+2024-10-16 13:20:04,933   Vortex 9: A = 0.3162, phi = 2.7077, l = 0
+2024-10-16 13:20:04,933   Vortex 10: A = 0.3162, phi = 2.7077, l = 0
+2024-10-16 13:20:05,146 Running Twin Vortices Optimization for N = 2, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:05,183 Optimization successful for Twins - N = 2, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:05,183   Vortex 1: A = 0.7071, phi = 3.8910, l = 0
+2024-10-16 13:20:05,183   Vortex 2: A = 0.7071, phi = 3.8910, l = 0
+2024-10-16 13:20:05,377 Running Non-Twin Vortices Optimization for N = 2, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:05,438 Optimization successful for Non-Twins - N = 2, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:05,438   Vortex 1: A = 0.7071, phi = 5.5013, l = 0
+2024-10-16 13:20:05,438   Vortex 2: A = 0.7071, phi = 4.6300, l = 0
+2024-10-16 13:20:05,632 Running Twin Vortices Optimization for N = 2, alpha = 1.5, Objective = difference
+2024-10-16 13:20:05,665 Optimization successful for Twins - N = 2, alpha = 1.5, Objective = Difference: Objective Value = -1.992028
+2024-10-16 13:20:05,666   Vortex 1: A = 0.7071, phi = 1.6538, l = 0
+2024-10-16 13:20:05,666   Vortex 2: A = 0.7071, phi = 1.6538, l = 0
+2024-10-16 13:20:05,861 Running Non-Twin Vortices Optimization for N = 2, alpha = 1.5, Objective = difference
+2024-10-16 13:20:05,990 Optimization successful for Non-Twins - N = 2, alpha = 1.5, Objective = Difference: Objective Value = -1.992028
+2024-10-16 13:20:05,990   Vortex 1: A = 0.7071, phi = 5.9554, l = 0
+2024-10-16 13:20:05,990   Vortex 2: A = 0.7071, phi = 5.9554, l = 0
+2024-10-16 13:20:06,480 Running Twin Vortices Optimization for N = 3, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:06,512 Optimization successful for Twins - N = 3, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:06,512   Vortex 1: A = 0.5774, phi = 1.3842, l = 0
+2024-10-16 13:20:06,512   Vortex 2: A = 0.5774, phi = 1.3842, l = 0
+2024-10-16 13:20:06,512   Vortex 3: A = 0.5774, phi = 1.3842, l = 0
+2024-10-16 13:20:06,709 Running Non-Twin Vortices Optimization for N = 3, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:06,791 Optimization successful for Non-Twins - N = 3, alpha = 1.5, Objective = Ratio: Objective Value = -250.889189
+2024-10-16 13:20:06,791   Vortex 1: A = 0.5774, phi = 3.1095, l = 0
+2024-10-16 13:20:06,791   Vortex 2: A = 0.5774, phi = 4.9239, l = 0
+2024-10-16 13:20:06,791   Vortex 3: A = 0.5774, phi = 0.6526, l = 0
+2024-10-16 13:20:06,977 Running Twin Vortices Optimization for N = 3, alpha = 1.5, Objective = difference
+2024-10-16 13:20:07,010 Optimization successful for Twins - N = 3, alpha = 1.5, Objective = Difference: Objective Value = -2.988043
+2024-10-16 13:20:07,010   Vortex 1: A = 0.5774, phi = 1.2681, l = 0
+2024-10-16 13:20:07,010   Vortex 2: A = 0.5774, phi = 1.2681, l = 0
+2024-10-16 13:20:07,010   Vortex 3: A = 0.5774, phi = 1.2681, l = 0
+2024-10-16 13:20:07,203 Running Non-Twin Vortices Optimization for N = 3, alpha = 1.5, Objective = difference
+2024-10-16 13:20:08,090 Optimization successful for Non-Twins - N = 3, alpha = 1.5, Objective = Difference: Objective Value = -2.988043
+2024-10-16 13:20:08,090   Vortex 1: A = 0.5774, phi = 2.2816, l = 0
+2024-10-16 13:20:08,090   Vortex 2: A = 0.5774, phi = 2.2816, l = 0
+2024-10-16 13:20:08,090   Vortex 3: A = 0.5773, phi = 2.2816, l = 0
+2024-10-16 13:20:08,280 Running Twin Vortices Optimization for N = 4, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:08,324 Optimization successful for Twins - N = 4, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:08,324   Vortex 1: A = 0.5000, phi = 4.7047, l = 0
+2024-10-16 13:20:08,324   Vortex 2: A = 0.5000, phi = 4.7047, l = 0
+2024-10-16 13:20:08,324   Vortex 3: A = 0.5000, phi = 4.7047, l = 0
+2024-10-16 13:20:08,324   Vortex 4: A = 0.5000, phi = 4.7047, l = 0
+2024-10-16 13:20:08,519 Running Non-Twin Vortices Optimization for N = 4, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:08,657 Optimization successful for Non-Twins - N = 4, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:08,657   Vortex 1: A = 0.5000, phi = 4.0482, l = 0
+2024-10-16 13:20:08,657   Vortex 2: A = 0.5000, phi = 5.8604, l = 0
+2024-10-16 13:20:08,657   Vortex 3: A = 0.5000, phi = 0.2158, l = 0
+2024-10-16 13:20:08,657   Vortex 4: A = 0.5000, phi = 1.7069, l = 0
+2024-10-16 13:20:08,845 Running Twin Vortices Optimization for N = 4, alpha = 1.5, Objective = difference
+2024-10-16 13:20:08,891 Optimization successful for Twins - N = 4, alpha = 1.5, Objective = Difference: Objective Value = -3.984057
+2024-10-16 13:20:08,891   Vortex 1: A = 0.5000, phi = 5.3207, l = 0
+2024-10-16 13:20:08,891   Vortex 2: A = 0.5000, phi = 5.3207, l = 0
+2024-10-16 13:20:08,891   Vortex 3: A = 0.5000, phi = 5.3207, l = 0
+2024-10-16 13:20:08,891   Vortex 4: A = 0.5000, phi = 5.3207, l = 0
+2024-10-16 13:20:09,095 Running Non-Twin Vortices Optimization for N = 4, alpha = 1.5, Objective = difference
+2024-10-16 13:20:11,032 Optimization successful for Non-Twins - N = 4, alpha = 1.5, Objective = Difference: Objective Value = -2.988043
+2024-10-16 13:20:11,032   Vortex 1: A = 0.5774, phi = 3.5269, l = 0
+2024-10-16 13:20:11,032   Vortex 2: A = 0.5773, phi = 3.5267, l = 0
+2024-10-16 13:20:11,032   Vortex 3: A = 0.5773, phi = 3.5267, l = 0
+2024-10-16 13:20:11,032   Vortex 4: A = 0.0000, phi = 1.4691, l = 0
+2024-10-16 13:20:11,228 Running Twin Vortices Optimization for N = 5, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:11,295 Optimization successful for Twins - N = 5, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:11,295   Vortex 1: A = 0.4472, phi = 3.8348, l = 0
+2024-10-16 13:20:11,295   Vortex 2: A = 0.4472, phi = 3.8348, l = 0
+2024-10-16 13:20:11,295   Vortex 3: A = 0.4472, phi = 3.8348, l = 0
+2024-10-16 13:20:11,295   Vortex 4: A = 0.4472, phi = 3.8348, l = 0
+2024-10-16 13:20:11,295   Vortex 5: A = 0.4472, phi = 3.8348, l = 0
+2024-10-16 13:20:11,496 Running Non-Twin Vortices Optimization for N = 5, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:11,743 Optimization successful for Non-Twins - N = 5, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:11,743   Vortex 1: A = 0.4472, phi = 0.1440, l = 0
+2024-10-16 13:20:11,743   Vortex 2: A = 0.4472, phi = 2.3570, l = 0
+2024-10-16 13:20:11,743   Vortex 3: A = 0.4472, phi = 3.9965, l = 0
+2024-10-16 13:20:11,743   Vortex 4: A = 0.4472, phi = 3.7504, l = 0
+2024-10-16 13:20:11,743   Vortex 5: A = 0.4472, phi = 5.2843, l = 0
+2024-10-16 13:20:11,936 Running Twin Vortices Optimization for N = 5, alpha = 1.5, Objective = difference
+2024-10-16 13:20:12,004 Optimization successful for Twins - N = 5, alpha = 1.5, Objective = Difference: Objective Value = -4.980071
+2024-10-16 13:20:12,004   Vortex 1: A = 0.4472, phi = 6.1482, l = 0
+2024-10-16 13:20:12,004   Vortex 2: A = 0.4472, phi = 6.1482, l = 0
+2024-10-16 13:20:12,004   Vortex 3: A = 0.4472, phi = 6.1482, l = 0
+2024-10-16 13:20:12,004   Vortex 4: A = 0.4472, phi = 6.1482, l = 0
+2024-10-16 13:20:12,004   Vortex 5: A = 0.4472, phi = 6.1482, l = 0
+2024-10-16 13:20:12,212 Running Non-Twin Vortices Optimization for N = 5, alpha = 1.5, Objective = difference
+2024-10-16 13:20:15,785 Optimization successful for Non-Twins - N = 5, alpha = 1.5, Objective = Difference: Objective Value = -3.984057
+2024-10-16 13:20:15,786   Vortex 1: A = 0.5000, phi = 2.8863, l = 0
+2024-10-16 13:20:15,786   Vortex 2: A = 0.5001, phi = 2.8862, l = 0
+2024-10-16 13:20:15,786   Vortex 3: A = 0.0000, phi = 0.6277, l = 0
+2024-10-16 13:20:15,786   Vortex 4: A = 0.5000, phi = 2.8861, l = 0
+2024-10-16 13:20:15,786   Vortex 5: A = 0.5000, phi = 2.8861, l = 0
+2024-10-16 13:20:15,983 Running Twin Vortices Optimization for N = 6, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:16,059 Optimization successful for Twins - N = 6, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:16,059   Vortex 1: A = 0.4082, phi = 5.4740, l = 0
+2024-10-16 13:20:16,059   Vortex 2: A = 0.4082, phi = 5.4740, l = 0
+2024-10-16 13:20:16,059   Vortex 3: A = 0.4082, phi = 5.4740, l = 0
+2024-10-16 13:20:16,059   Vortex 4: A = 0.4082, phi = 5.4740, l = 0
+2024-10-16 13:20:16,059   Vortex 5: A = 0.4082, phi = 5.4740, l = 0
+2024-10-16 13:20:16,059   Vortex 6: A = 0.4082, phi = 5.4740, l = 0
+2024-10-16 13:20:16,263 Running Non-Twin Vortices Optimization for N = 6, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:16,596 Optimization successful for Non-Twins - N = 6, alpha = 1.5, Objective = Ratio: Objective Value = -250.889189
+2024-10-16 13:20:16,596   Vortex 1: A = 0.4082, phi = 0.4184, l = 0
+2024-10-16 13:20:16,596   Vortex 2: A = 0.4082, phi = 2.4175, l = 0
+2024-10-16 13:20:16,596   Vortex 3: A = 0.4082, phi = 4.3448, l = 0
+2024-10-16 13:20:16,596   Vortex 4: A = 0.4082, phi = 4.6984, l = 0
+2024-10-16 13:20:16,596   Vortex 5: A = 0.4082, phi = 0.9254, l = 0
+2024-10-16 13:20:16,596   Vortex 6: A = 0.4082, phi = 3.1853, l = 0
+2024-10-16 13:20:16,792 Running Twin Vortices Optimization for N = 6, alpha = 1.5, Objective = difference
+2024-10-16 13:20:16,868 Optimization successful for Twins - N = 6, alpha = 1.5, Objective = Difference: Objective Value = -5.976085
+2024-10-16 13:20:16,868   Vortex 1: A = 0.4082, phi = 5.8448, l = 0
+2024-10-16 13:20:16,868   Vortex 2: A = 0.4082, phi = 5.8448, l = 0
+2024-10-16 13:20:16,869   Vortex 3: A = 0.4082, phi = 5.8448, l = 0
+2024-10-16 13:20:16,869   Vortex 4: A = 0.4082, phi = 5.8448, l = 0
+2024-10-16 13:20:16,869   Vortex 5: A = 0.4082, phi = 5.8448, l = 0
+2024-10-16 13:20:16,869   Vortex 6: A = 0.4082, phi = 5.8448, l = 0
+2024-10-16 13:20:17,071 Running Non-Twin Vortices Optimization for N = 6, alpha = 1.5, Objective = difference
+2024-10-16 13:20:21,092 Optimization successful for Non-Twins - N = 6, alpha = 1.5, Objective = Difference: Objective Value = -5.976086
+2024-10-16 13:20:21,092   Vortex 1: A = 0.4082, phi = 0.0000, l = 0
+2024-10-16 13:20:21,092   Vortex 2: A = 0.4083, phi = 0.0000, l = 0
+2024-10-16 13:20:21,092   Vortex 3: A = 0.4082, phi = 6.2832, l = 0
+2024-10-16 13:20:21,092   Vortex 4: A = 0.4083, phi = 6.2831, l = 0
+2024-10-16 13:20:21,092   Vortex 5: A = 0.4082, phi = 0.0000, l = 0
+2024-10-16 13:20:21,092   Vortex 6: A = 0.4083, phi = 6.2831, l = 0
+2024-10-16 13:20:21,292 Running Twin Vortices Optimization for N = 7, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:21,378 Optimization successful for Twins - N = 7, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:21,378   Vortex 1: A = 0.3780, phi = 5.5617, l = 0
+2024-10-16 13:20:21,379   Vortex 2: A = 0.3780, phi = 5.5617, l = 0
+2024-10-16 13:20:21,379   Vortex 3: A = 0.3780, phi = 5.5617, l = 0
+2024-10-16 13:20:21,379   Vortex 4: A = 0.3780, phi = 5.5617, l = 0
+2024-10-16 13:20:21,379   Vortex 5: A = 0.3780, phi = 5.5617, l = 0
+2024-10-16 13:20:21,379   Vortex 6: A = 0.3780, phi = 5.5617, l = 0
+2024-10-16 13:20:21,379   Vortex 7: A = 0.3780, phi = 5.5617, l = 0
+2024-10-16 13:20:21,586 Running Non-Twin Vortices Optimization for N = 7, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:22,024 Optimization successful for Non-Twins - N = 7, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:22,024   Vortex 1: A = 0.3780, phi = 1.1837, l = 0
+2024-10-16 13:20:22,024   Vortex 2: A = 0.3780, phi = 4.4459, l = 0
+2024-10-16 13:20:22,024   Vortex 3: A = 0.3780, phi = 3.8320, l = 0
+2024-10-16 13:20:22,024   Vortex 4: A = 0.3780, phi = 2.0369, l = 0
+2024-10-16 13:20:22,024   Vortex 5: A = 0.3780, phi = 5.4915, l = 0
+2024-10-16 13:20:22,024   Vortex 6: A = 0.3780, phi = 2.1922, l = 0
+2024-10-16 13:20:22,024   Vortex 7: A = 0.3780, phi = 0.7982, l = 0
+2024-10-16 13:20:22,221 Running Twin Vortices Optimization for N = 7, alpha = 1.5, Objective = difference
+2024-10-16 13:20:22,304 Optimization successful for Twins - N = 7, alpha = 1.5, Objective = Difference: Objective Value = -6.972099
+2024-10-16 13:20:22,304   Vortex 1: A = 0.3780, phi = 6.1607, l = 0
+2024-10-16 13:20:22,304   Vortex 2: A = 0.3780, phi = 6.1607, l = 0
+2024-10-16 13:20:22,304   Vortex 3: A = 0.3780, phi = 6.1607, l = 0
+2024-10-16 13:20:22,304   Vortex 4: A = 0.3780, phi = 6.1607, l = 0
+2024-10-16 13:20:22,304   Vortex 5: A = 0.3780, phi = 6.1607, l = 0
+2024-10-16 13:20:22,304   Vortex 6: A = 0.3780, phi = 6.1607, l = 0
+2024-10-16 13:20:22,304   Vortex 7: A = 0.3780, phi = 6.1607, l = 0
+2024-10-16 13:20:22,875 Running Non-Twin Vortices Optimization for N = 7, alpha = 1.5, Objective = difference
+2024-10-16 13:20:27,256 Optimization successful for Non-Twins - N = 7, alpha = 1.5, Objective = Difference: Objective Value = -3.984057
+2024-10-16 13:20:27,256   Vortex 1: A = 0.0000, phi = 1.7710, l = 0
+2024-10-16 13:20:27,256   Vortex 2: A = 0.0000, phi = 0.5925, l = 0
+2024-10-16 13:20:27,256   Vortex 3: A = 0.5001, phi = 5.1629, l = 0
+2024-10-16 13:20:27,256   Vortex 4: A = 0.0000, phi = 2.5901, l = 0
+2024-10-16 13:20:27,256   Vortex 5: A = 0.5000, phi = 5.1627, l = 0
+2024-10-16 13:20:27,256   Vortex 6: A = 0.5000, phi = 5.1631, l = 0
+2024-10-16 13:20:27,256   Vortex 7: A = 0.5000, phi = 5.1627, l = 0
+2024-10-16 13:20:27,461 Running Twin Vortices Optimization for N = 8, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:27,543 Optimization successful for Twins - N = 8, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:27,543   Vortex 1: A = 0.3536, phi = 6.1857, l = 0
+2024-10-16 13:20:27,543   Vortex 2: A = 0.3536, phi = 6.1857, l = 0
+2024-10-16 13:20:27,543   Vortex 3: A = 0.3536, phi = 6.1857, l = 0
+2024-10-16 13:20:27,543   Vortex 4: A = 0.3536, phi = 6.1857, l = 0
+2024-10-16 13:20:27,543   Vortex 5: A = 0.3536, phi = 6.1857, l = 0
+2024-10-16 13:20:27,543   Vortex 6: A = 0.3536, phi = 6.1857, l = 0
+2024-10-16 13:20:27,543   Vortex 7: A = 0.3536, phi = 6.1857, l = 0
+2024-10-16 13:20:27,543   Vortex 8: A = 0.3536, phi = 6.1857, l = 0
+2024-10-16 13:20:27,748 Running Non-Twin Vortices Optimization for N = 8, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:28,219 Optimization successful for Non-Twins - N = 8, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:28,219   Vortex 1: A = 0.3536, phi = 1.3173, l = 0
+2024-10-16 13:20:28,219   Vortex 2: A = 0.3536, phi = 3.8307, l = 0
+2024-10-16 13:20:28,219   Vortex 3: A = 0.3536, phi = 0.0850, l = 0
+2024-10-16 13:20:28,219   Vortex 4: A = 0.3536, phi = 2.3447, l = 0
+2024-10-16 13:20:28,219   Vortex 5: A = 0.3536, phi = 0.0035, l = 0
+2024-10-16 13:20:28,219   Vortex 6: A = 0.3536, phi = 3.0796, l = 0
+2024-10-16 13:20:28,219   Vortex 7: A = 0.3536, phi = 0.1855, l = 0
+2024-10-16 13:20:28,219   Vortex 8: A = 0.3536, phi = 1.1898, l = 0
+2024-10-16 13:20:28,415 Running Twin Vortices Optimization for N = 8, alpha = 1.5, Objective = difference
+2024-10-16 13:20:28,501 Optimization successful for Twins - N = 8, alpha = 1.5, Objective = Difference: Objective Value = -7.968113
+2024-10-16 13:20:28,502   Vortex 1: A = 0.3536, phi = 2.6828, l = 0
+2024-10-16 13:20:28,502   Vortex 2: A = 0.3536, phi = 2.6828, l = 0
+2024-10-16 13:20:28,502   Vortex 3: A = 0.3536, phi = 2.6828, l = 0
+2024-10-16 13:20:28,502   Vortex 4: A = 0.3536, phi = 2.6828, l = 0
+2024-10-16 13:20:28,502   Vortex 5: A = 0.3536, phi = 2.6828, l = 0
+2024-10-16 13:20:28,502   Vortex 6: A = 0.3536, phi = 2.6828, l = 0
+2024-10-16 13:20:28,502   Vortex 7: A = 0.3536, phi = 2.6828, l = 0
+2024-10-16 13:20:28,502   Vortex 8: A = 0.3536, phi = 2.6828, l = 0
+2024-10-16 13:20:28,707 Running Non-Twin Vortices Optimization for N = 8, alpha = 1.5, Objective = difference
+2024-10-16 13:20:38,609 Optimization successful for Non-Twins - N = 8, alpha = 1.5, Objective = Difference: Objective Value = -5.976085
+2024-10-16 13:20:38,609   Vortex 1: A = 0.4082, phi = 2.1803, l = 0
+2024-10-16 13:20:38,609   Vortex 2: A = 0.0000, phi = 4.6965, l = 0
+2024-10-16 13:20:38,609   Vortex 3: A = 0.4082, phi = 2.1803, l = 0
+2024-10-16 13:20:38,609   Vortex 4: A = 0.4082, phi = 2.1803, l = 0
+2024-10-16 13:20:38,609   Vortex 5: A = 0.0000, phi = 5.0032, l = 0
+2024-10-16 13:20:38,609   Vortex 6: A = 0.4083, phi = 2.1801, l = 0
+2024-10-16 13:20:38,609   Vortex 7: A = 0.4082, phi = 2.1804, l = 0
+2024-10-16 13:20:38,609   Vortex 8: A = 0.4082, phi = 2.1802, l = 0
+2024-10-16 13:20:38,809 Running Twin Vortices Optimization for N = 9, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:38,892 Optimization successful for Twins - N = 9, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:38,893   Vortex 1: A = 0.3333, phi = 0.3239, l = 0
+2024-10-16 13:20:38,893   Vortex 2: A = 0.3333, phi = 0.3239, l = 0
+2024-10-16 13:20:38,893   Vortex 3: A = 0.3333, phi = 0.3239, l = 0
+2024-10-16 13:20:38,893   Vortex 4: A = 0.3333, phi = 0.3239, l = 0
+2024-10-16 13:20:38,893   Vortex 5: A = 0.3333, phi = 0.3239, l = 0
+2024-10-16 13:20:38,893   Vortex 6: A = 0.3333, phi = 0.3239, l = 0
+2024-10-16 13:20:38,893   Vortex 7: A = 0.3333, phi = 0.3239, l = 0
+2024-10-16 13:20:38,893   Vortex 8: A = 0.3333, phi = 0.3239, l = 0
+2024-10-16 13:20:38,893   Vortex 9: A = 0.3333, phi = 0.3239, l = 0
+2024-10-16 13:20:39,096 Running Non-Twin Vortices Optimization for N = 9, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:39,722 Optimization successful for Non-Twins - N = 9, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:39,722   Vortex 1: A = 0.3333, phi = 3.9986, l = 0
+2024-10-16 13:20:39,723   Vortex 2: A = 0.3333, phi = 2.8875, l = 0
+2024-10-16 13:20:39,723   Vortex 3: A = 0.3333, phi = 0.5076, l = 0
+2024-10-16 13:20:39,723   Vortex 4: A = 0.3333, phi = 5.9734, l = 0
+2024-10-16 13:20:39,723   Vortex 5: A = 0.3333, phi = 1.8055, l = 0
+2024-10-16 13:20:39,723   Vortex 6: A = 0.3333, phi = 2.1334, l = 0
+2024-10-16 13:20:39,723   Vortex 7: A = 0.3333, phi = 1.2062, l = 0
+2024-10-16 13:20:39,723   Vortex 8: A = 0.3333, phi = 4.5741, l = 0
+2024-10-16 13:20:39,723   Vortex 9: A = 0.3333, phi = 3.6592, l = 0
+2024-10-16 13:20:39,920 Running Twin Vortices Optimization for N = 9, alpha = 1.5, Objective = difference
+2024-10-16 13:20:40,013 Optimization successful for Twins - N = 9, alpha = 1.5, Objective = Difference: Objective Value = -8.964128
+2024-10-16 13:20:40,013   Vortex 1: A = 0.3333, phi = 4.6029, l = 0
+2024-10-16 13:20:40,013   Vortex 2: A = 0.3333, phi = 4.6029, l = 0
+2024-10-16 13:20:40,013   Vortex 3: A = 0.3333, phi = 4.6029, l = 0
+2024-10-16 13:20:40,013   Vortex 4: A = 0.3333, phi = 4.6029, l = 0
+2024-10-16 13:20:40,013   Vortex 5: A = 0.3333, phi = 4.6029, l = 0
+2024-10-16 13:20:40,013   Vortex 6: A = 0.3333, phi = 4.6029, l = 0
+2024-10-16 13:20:40,013   Vortex 7: A = 0.3333, phi = 4.6029, l = 0
+2024-10-16 13:20:40,013   Vortex 8: A = 0.3333, phi = 4.6029, l = 0
+2024-10-16 13:20:40,013   Vortex 9: A = 0.3333, phi = 4.6029, l = 0
+2024-10-16 13:20:40,218 Running Non-Twin Vortices Optimization for N = 9, alpha = 1.5, Objective = difference
+2024-10-16 13:20:53,073 Optimization successful for Non-Twins - N = 9, alpha = 1.5, Objective = Difference: Objective Value = -5.976085
+2024-10-16 13:20:53,074   Vortex 1: A = 0.0000, phi = 5.5195, l = 0
+2024-10-16 13:20:53,074   Vortex 2: A = 0.4082, phi = 3.1538, l = 0
+2024-10-16 13:20:53,074   Vortex 3: A = 0.4083, phi = 3.1539, l = 0
+2024-10-16 13:20:53,074   Vortex 4: A = 0.4082, phi = 3.1540, l = 0
+2024-10-16 13:20:53,074   Vortex 5: A = 0.4083, phi = 3.1540, l = 0
+2024-10-16 13:20:53,074   Vortex 6: A = 0.4083, phi = 3.1539, l = 0
+2024-10-16 13:20:53,074   Vortex 7: A = 0.0000, phi = 1.3494, l = 0
+2024-10-16 13:20:53,074   Vortex 8: A = 0.0000, phi = 6.0403, l = 0
+2024-10-16 13:20:53,074   Vortex 9: A = 0.4083, phi = 3.1537, l = 0
+2024-10-16 13:20:53,283 Running Twin Vortices Optimization for N = 10, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:53,400 Optimization successful for Twins - N = 10, alpha = 1.5, Objective = Ratio: Objective Value = -250.889190
+2024-10-16 13:20:53,400   Vortex 1: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,401   Vortex 2: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,401   Vortex 3: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,401   Vortex 4: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,401   Vortex 5: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,401   Vortex 6: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,401   Vortex 7: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,401   Vortex 8: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,401   Vortex 9: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,401   Vortex 10: A = 0.3162, phi = 4.2850, l = 0
+2024-10-16 13:20:53,611 Running Non-Twin Vortices Optimization for N = 10, alpha = 1.5, Objective = ratio
+2024-10-16 13:20:54,456 Optimization successful for Non-Twins - N = 10, alpha = 1.5, Objective = Ratio: Objective Value = -250.889189
+2024-10-16 13:20:54,456   Vortex 1: A = 0.3162, phi = 3.4702, l = 0
+2024-10-16 13:20:54,456   Vortex 2: A = 0.3162, phi = 6.0582, l = 0
+2024-10-16 13:20:54,456   Vortex 3: A = 0.3162, phi = 5.6882, l = 0
+2024-10-16 13:20:54,456   Vortex 4: A = 0.3162, phi = 0.6141, l = 0
+2024-10-16 13:20:54,457   Vortex 5: A = 0.3162, phi = 1.1921, l = 0
+2024-10-16 13:20:54,457   Vortex 6: A = 0.3162, phi = 1.3654, l = 0
+2024-10-16 13:20:54,457   Vortex 7: A = 0.3162, phi = 4.6028, l = 0
+2024-10-16 13:20:54,457   Vortex 8: A = 0.3162, phi = 3.5243, l = 0
+2024-10-16 13:20:54,457   Vortex 9: A = 0.3162, phi = 3.2227, l = 0
+2024-10-16 13:20:54,457   Vortex 10: A = 0.3162, phi = 3.4442, l = 0
+2024-10-16 13:20:54,656 Running Twin Vortices Optimization for N = 10, alpha = 1.5, Objective = difference
+2024-10-16 13:20:54,772 Optimization successful for Twins - N = 10, alpha = 1.5, Objective = Difference: Objective Value = -9.960142
+2024-10-16 13:20:54,772   Vortex 1: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,772   Vortex 2: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,772   Vortex 3: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,772   Vortex 4: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,772   Vortex 5: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,772   Vortex 6: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,772   Vortex 7: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,772   Vortex 8: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,773   Vortex 9: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,773   Vortex 10: A = 0.3162, phi = 2.8979, l = 0
+2024-10-16 13:20:54,980 Running Non-Twin Vortices Optimization for N = 10, alpha = 1.5, Objective = difference
+2024-10-16 13:21:13,211 Optimization successful for Non-Twins - N = 10, alpha = 1.5, Objective = Difference: Objective Value = -6.972099
+2024-10-16 13:21:13,211   Vortex 1: A = 0.3780, phi = 0.0000, l = 0
+2024-10-16 13:21:13,211   Vortex 2: A = 0.3780, phi = 6.2832, l = 0
+2024-10-16 13:21:13,211   Vortex 3: A = 0.3780, phi = 6.2832, l = 0
+2024-10-16 13:21:13,211   Vortex 4: A = 0.0000, phi = 3.1875, l = 0
+2024-10-16 13:21:13,211   Vortex 5: A = 0.3780, phi = 6.2832, l = 0
+2024-10-16 13:21:13,211   Vortex 6: A = 0.3780, phi = 0.0000, l = 0
+2024-10-16 13:21:13,211   Vortex 7: A = 0.0000, phi = 3.2424, l = 0
+2024-10-16 13:21:13,211   Vortex 8: A = 0.0000, phi = 3.2330, l = 0
+2024-10-16 13:21:13,211   Vortex 9: A = 0.3780, phi = 6.2832, l = 0
+2024-10-16 13:21:13,211   Vortex 10: A = 0.3780, phi = 6.2832, l = 0
+2024-10-16 13:21:13,423 Report generated: optimization_report.txt

@@ -1,0 +1,69 @@
+2024-10-16 11:34:44,344 Available CPU cores: 16
+2024-10-16 11:34:44,344 Available memory: 12.11 GB
+2024-10-16 11:34:44,344 Running optimization for N = 2, alpha = 0.5
+2024-10-16 11:34:44,441 Optimization successful for N = 2: Objective Value = -0.000000
+2024-10-16 11:34:44,441 Vortex 1: A = 0.7071, phi = 2.1277, l = 0
+2024-10-16 11:34:44,441 Vortex 2: A = 0.7071, phi = 1.7388, l = 0
+2024-10-16 11:34:45,156 Running optimization for N = 3, alpha = 0.5
+2024-10-16 11:34:45,319 Optimization successful for N = 3: Objective Value = -0.000000
+2024-10-16 11:34:45,319 Vortex 1: A = 0.5774, phi = 1.1039, l = 0
+2024-10-16 11:34:45,319 Vortex 2: A = 0.5774, phi = 1.5515, l = 0
+2024-10-16 11:34:45,319 Vortex 3: A = 0.5774, phi = 3.8906, l = 0
+2024-10-16 11:34:45,609 Running optimization for N = 4, alpha = 0.5
+2024-10-16 11:34:45,855 Optimization successful for N = 4: Objective Value = -0.000000
+2024-10-16 11:34:45,856 Vortex 1: A = 0.5000, phi = 1.0538, l = 0
+2024-10-16 11:34:45,856 Vortex 2: A = 0.5000, phi = 4.4963, l = 0
+2024-10-16 11:34:45,856 Vortex 3: A = 0.5000, phi = 0.2668, l = 0
+2024-10-16 11:34:45,856 Vortex 4: A = 0.5000, phi = 5.1610, l = 0
+2024-10-16 11:34:46,142 Running optimization for N = 5, alpha = 0.5
+2024-10-16 11:34:46,498 Optimization successful for N = 5: Objective Value = -0.000000
+2024-10-16 11:34:46,498 Vortex 1: A = 0.4472, phi = 5.3488, l = 0
+2024-10-16 11:34:46,498 Vortex 2: A = 0.4472, phi = 5.0026, l = 0
+2024-10-16 11:34:46,498 Vortex 3: A = 0.4472, phi = 3.5133, l = 0
+2024-10-16 11:34:46,498 Vortex 4: A = 0.4472, phi = 0.9413, l = 0
+2024-10-16 11:34:46,498 Vortex 5: A = 0.4472, phi = 5.5040, l = 0
+2024-10-16 11:34:46,819 Running optimization for N = 2, alpha = 1.0
+2024-10-16 11:34:46,876 Optimization successful for N = 2: Objective Value = -0.000000
+2024-10-16 11:34:46,876 Vortex 1: A = 0.7071, phi = 1.0277, l = 0
+2024-10-16 11:34:46,876 Vortex 2: A = 0.7071, phi = 3.8906, l = 0
+2024-10-16 11:34:47,144 Running optimization for N = 3, alpha = 1.0
+2024-10-16 11:34:47,308 Optimization successful for N = 3: Objective Value = -0.000000
+2024-10-16 11:34:47,308 Vortex 1: A = 0.5774, phi = 4.9475, l = 0
+2024-10-16 11:34:47,308 Vortex 2: A = 0.5774, phi = 3.1563, l = 0
+2024-10-16 11:34:47,308 Vortex 3: A = 0.5774, phi = 1.4646, l = 0
+2024-10-16 11:34:47,582 Running optimization for N = 4, alpha = 1.0
+2024-10-16 11:34:47,824 Optimization successful for N = 4: Objective Value = -0.000000
+2024-10-16 11:34:47,824 Vortex 1: A = 0.5000, phi = 1.8594, l = 0
+2024-10-16 11:34:47,824 Vortex 2: A = 0.5000, phi = 2.0572, l = 0
+2024-10-16 11:34:47,824 Vortex 3: A = 0.5000, phi = 2.8686, l = 0
+2024-10-16 11:34:47,824 Vortex 4: A = 0.5000, phi = 5.0190, l = 0
+2024-10-16 11:34:48,104 Running optimization for N = 5, alpha = 1.0
+2024-10-16 11:34:48,466 Optimization successful for N = 5: Objective Value = -0.000000
+2024-10-16 11:34:48,466 Vortex 1: A = 0.4472, phi = 3.2715, l = 0
+2024-10-16 11:34:48,466 Vortex 2: A = 0.4472, phi = 5.2737, l = 0
+2024-10-16 11:34:48,466 Vortex 3: A = 0.4472, phi = 4.6221, l = 0
+2024-10-16 11:34:48,466 Vortex 4: A = 0.4472, phi = 5.8994, l = 0
+2024-10-16 11:34:48,466 Vortex 5: A = 0.4472, phi = 2.3532, l = 0
+2024-10-16 11:34:48,803 Running optimization for N = 2, alpha = 1.5
+2024-10-16 11:34:48,857 Optimization successful for N = 2: Objective Value = -0.000000
+2024-10-16 11:34:48,858 Vortex 1: A = 0.7071, phi = 2.4096, l = 0
+2024-10-16 11:34:48,863 Vortex 2: A = 0.7071, phi = 2.1941, l = 0
+2024-10-16 11:34:49,127 Running optimization for N = 3, alpha = 1.5
+2024-10-16 11:34:49,249 Optimization successful for N = 3: Objective Value = -0.000000
+2024-10-16 11:34:49,249 Vortex 1: A = 0.5774, phi = 5.3827, l = 0
+2024-10-16 11:34:49,249 Vortex 2: A = 0.5774, phi = 2.7940, l = 0
+2024-10-16 11:34:49,249 Vortex 3: A = 0.5774, phi = 5.8587, l = 0
+2024-10-16 11:34:49,517 Running optimization for N = 4, alpha = 1.5
+2024-10-16 11:34:49,761 Optimization successful for N = 4: Objective Value = -0.000000
+2024-10-16 11:34:49,761 Vortex 1: A = 0.5000, phi = 5.3283, l = 0
+2024-10-16 11:34:49,761 Vortex 2: A = 0.5000, phi = 0.3424, l = 0
+2024-10-16 11:34:49,761 Vortex 3: A = 0.5000, phi = 5.0738, l = 0
+2024-10-16 11:34:49,761 Vortex 4: A = 0.5000, phi = 3.4122, l = 0
+2024-10-16 11:34:50,043 Running optimization for N = 5, alpha = 1.5
+2024-10-16 11:34:50,395 Optimization successful for N = 5: Objective Value = -0.000000
+2024-10-16 11:34:50,395 Vortex 1: A = 0.4472, phi = 2.1605, l = 0
+2024-10-16 11:34:50,395 Vortex 2: A = 0.4472, phi = 4.4839, l = 0
+2024-10-16 11:34:50,395 Vortex 3: A = 0.4472, phi = 1.1963, l = 0
+2024-10-16 11:34:50,395 Vortex 4: A = 0.4472, phi = 5.8194, l = 0
+2024-10-16 11:34:50,395 Vortex 5: A = 0.4472, phi = 2.2686, l = 0
+2024-10-16 11:34:50,682 Report generated: optimization_report.txt

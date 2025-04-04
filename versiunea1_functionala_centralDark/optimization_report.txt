@@ -1,0 +1,207 @@
+Optimization Report
+===================
+
+N = 2, alpha = 0.5
+Objective Value: -13.935833
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 5.6461
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 0.2417
+    Topological charge (l): 0
+
+N = 3, alpha = 0.5
+Objective Value: -13.935844
+  Vortex 1:
+    Amplitude (A): 0.0000
+    Phase (phi): 4.3557
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.8184
+    Phase (phi): 2.7274
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5746
+    Phase (phi): 2.1867
+    Topological charge (l): 0
+
+N = 4, alpha = 0.5
+Objective Value: -13.935848
+  Vortex 1:
+    Amplitude (A): 0.0447
+    Phase (phi): 4.8913
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7031
+    Phase (phi): 2.9532
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.7097
+    Phase (phi): 3.4085
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.0000
+    Phase (phi): 1.3936
+    Topological charge (l): 0
+
+N = 5, alpha = 0.5
+Objective Value: -13.935819
+  Vortex 1:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.2597
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.5673
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4472
+    Phase (phi): 6.1714
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.4472
+    Phase (phi): 3.3012
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.4472
+    Phase (phi): 1.3464
+    Topological charge (l): 0
+
+N = 2, alpha = 1.0
+Objective Value: -66.089803
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 6.2786
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 0.0245
+    Topological charge (l): 0
+
+N = 3, alpha = 1.0
+Objective Value: -66.089804
+  Vortex 1:
+    Amplitude (A): 0.0000
+    Phase (phi): 1.5380
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7069
+    Phase (phi): 5.8352
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.7073
+    Phase (phi): 5.8357
+    Topological charge (l): 0
+
+N = 4, alpha = 1.0
+Objective Value: -66.090452
+  Vortex 1:
+    Amplitude (A): 0.5414
+    Phase (phi): 1.9109
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.6167
+    Phase (phi): 2.2907
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.0000
+    Phase (phi): 6.1851
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5714
+    Phase (phi): 2.4584
+    Topological charge (l): 0
+
+N = 5, alpha = 1.0
+Objective Value: -66.090894
+  Vortex 1:
+    Amplitude (A): 0.4756
+    Phase (phi): 0.0837
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.0000
+    Phase (phi): 4.0347
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4984
+    Phase (phi): 6.2832
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5145
+    Phase (phi): 0.0000
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.5106
+    Phase (phi): 0.0495
+    Topological charge (l): 0
+
+N = 2, alpha = 1.5
+Objective Value: -250.144409
+  Vortex 1:
+    Amplitude (A): 0.7071
+    Phase (phi): 4.3246
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.7071
+    Phase (phi): 4.3292
+    Topological charge (l): 0
+
+N = 3, alpha = 1.5
+Objective Value: -250.154839
+  Vortex 1:
+    Amplitude (A): 0.5773
+    Phase (phi): 4.7422
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5773
+    Phase (phi): 4.7425
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5774
+    Phase (phi): 4.7420
+    Topological charge (l): 0
+
+N = 4, alpha = 1.5
+Objective Value: -250.160052
+  Vortex 1:
+    Amplitude (A): 0.4953
+    Phase (phi): 3.3151
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.5005
+    Phase (phi): 3.3162
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.4984
+    Phase (phi): 3.3217
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5057
+    Phase (phi): 3.3022
+    Topological charge (l): 0
+
+N = 5, alpha = 1.5
+Objective Value: -250.154838
+  Vortex 1:
+    Amplitude (A): 0.5775
+    Phase (phi): 3.1425
+    Topological charge (l): 0
+  Vortex 2:
+    Amplitude (A): 0.0000
+    Phase (phi): 0.1322
+    Topological charge (l): 0
+  Vortex 3:
+    Amplitude (A): 0.5750
+    Phase (phi): 3.1497
+    Topological charge (l): 0
+  Vortex 4:
+    Amplitude (A): 0.5796
+    Phase (phi): 3.1365
+    Topological charge (l): 0
+  Vortex 5:
+    Amplitude (A): 0.0000
+    Phase (phi): 4.8562
+    Topological charge (l): 0
+

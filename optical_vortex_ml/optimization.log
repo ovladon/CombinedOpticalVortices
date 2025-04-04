@@ -1,0 +1,255 @@
+2024-10-17 12:09:19,524 INFO: Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2024-10-17 12:09:19,524 INFO: NumExpr defaulting to 8 threads.
+2024-10-17 12:09:19,754 INFO: Starting parameter sweep for optical vortex optimization.
+2024-10-17 12:09:19,755 INFO: Created new run directory: ml_runs/run_20241017_120919
+2024-10-17 12:09:19,756 INFO: Available CPU cores: 8
+2024-10-17 12:09:19,756 INFO: Available memory: 11.35 GB
+2024-10-17 12:09:19,760 INFO: Starting Twin Vortices Optimization - N: 6, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 12:17:15,061 INFO: Optimization successful for Twin Vortices - N = 6, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 12:17:15,061 INFO:   Vortex 1: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 12:17:15,061 INFO:   Vortex 2: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 12:17:15,061 INFO:   Vortex 3: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 12:17:15,061 INFO:   Vortex 4: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 12:17:15,061 INFO:   Vortex 5: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 12:17:15,061 INFO:   Vortex 6: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 12:17:15,945 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_twins_N6_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 12:17:15,945 INFO: Starting Non-Twin Vortices Optimization - N: 6, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 12:24:45,155 INFO: Optimization successful for Non-Twin Vortices - N = 6, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 12:24:45,156 INFO:   Vortex 1: A = 1.2131, phi = 2.7376, l = 3
+2024-10-17 12:24:45,156 INFO:   Vortex 2: A = 9.6832, phi = 3.0093, l = 2
+2024-10-17 12:24:45,156 INFO:   Vortex 3: A = 5.6941, phi = 0.4358, l = 2
+2024-10-17 12:24:45,156 INFO:   Vortex 4: A = 2.9867, phi = 0.8944, l = 2
+2024-10-17 12:24:45,156 INFO:   Vortex 5: A = 2.2666, phi = 1.2530, l = 2
+2024-10-17 12:24:45,156 INFO:   Vortex 6: A = 6.7160, phi = 4.8819, l = 2
+2024-10-17 12:24:45,775 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_non_twins_N6_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 12:24:45,775 INFO: Starting Twin Vortices Optimization - N: 7, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 12:33:53,393 INFO: Optimization successful for Twin Vortices - N = 7, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 12:33:53,393 INFO:   Vortex 1: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 12:33:53,393 INFO:   Vortex 2: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 12:33:53,393 INFO:   Vortex 3: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 12:33:53,393 INFO:   Vortex 4: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 12:33:53,393 INFO:   Vortex 5: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 12:33:53,393 INFO:   Vortex 6: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 12:33:53,393 INFO:   Vortex 7: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 12:33:53,946 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_twins_N7_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 12:33:53,947 INFO: Starting Non-Twin Vortices Optimization - N: 7, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 12:42:37,978 INFO: Optimization successful for Non-Twin Vortices - N = 7, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 12:42:37,978 INFO:   Vortex 1: A = 9.9377, phi = 2.8986, l = 2
+2024-10-17 12:42:37,978 INFO:   Vortex 2: A = 2.0253, phi = 1.7094, l = 1
+2024-10-17 12:42:37,978 INFO:   Vortex 3: A = 1.1037, phi = 5.4263, l = 2
+2024-10-17 12:42:37,978 INFO:   Vortex 4: A = 2.0206, phi = 2.7333, l = 3
+2024-10-17 12:42:37,979 INFO:   Vortex 5: A = 6.4156, phi = 2.0017, l = 2
+2024-10-17 12:42:37,979 INFO:   Vortex 6: A = 9.8484, phi = 5.8739, l = 2
+2024-10-17 12:42:37,979 INFO:   Vortex 7: A = 0.1969, phi = 2.3620, l = 1
+2024-10-17 12:42:38,601 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_non_twins_N7_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 12:42:38,601 INFO: Starting Twin Vortices Optimization - N: 8, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 12:53:14,980 INFO: Optimization successful for Twin Vortices - N = 8, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 12:53:14,980 INFO:   Vortex 1: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 12:53:14,980 INFO:   Vortex 2: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 12:53:14,980 INFO:   Vortex 3: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 12:53:14,980 INFO:   Vortex 4: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 12:53:14,980 INFO:   Vortex 5: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 12:53:14,980 INFO:   Vortex 6: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 12:53:14,980 INFO:   Vortex 7: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 12:53:14,980 INFO:   Vortex 8: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 12:53:15,525 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_twins_N8_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 12:53:15,525 INFO: Starting Non-Twin Vortices Optimization - N: 8, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 13:02:47,383 INFO: Optimization successful for Non-Twin Vortices - N = 8, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 13:02:47,383 INFO:   Vortex 1: A = 2.9298, phi = 3.6861, l = 1
+2024-10-17 13:02:47,383 INFO:   Vortex 2: A = 2.2295, phi = 0.5626, l = 2
+2024-10-17 13:02:47,383 INFO:   Vortex 3: A = 0.2627, phi = 3.3591, l = 2
+2024-10-17 13:02:47,384 INFO:   Vortex 4: A = 8.3447, phi = 4.3967, l = 2
+2024-10-17 13:02:47,384 INFO:   Vortex 5: A = 2.1163, phi = 0.7075, l = 3
+2024-10-17 13:02:47,384 INFO:   Vortex 6: A = 2.6326, phi = 2.7213, l = 2
+2024-10-17 13:02:47,384 INFO:   Vortex 7: A = 4.5282, phi = 4.3630, l = 3
+2024-10-17 13:02:47,384 INFO:   Vortex 8: A = 0.5334, phi = 2.6751, l = 1
+2024-10-17 13:02:47,938 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_non_twins_N8_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 13:02:47,938 INFO: Starting Twin Vortices Optimization - N: 9, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 13:13:46,236 INFO: Optimization successful for Twin Vortices - N = 9, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 13:13:46,236 INFO:   Vortex 1: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 13:13:46,236 INFO:   Vortex 2: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 13:13:46,236 INFO:   Vortex 3: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 13:13:46,236 INFO:   Vortex 4: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 13:13:46,236 INFO:   Vortex 5: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 13:13:46,236 INFO:   Vortex 6: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 13:13:46,236 INFO:   Vortex 7: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 13:13:46,237 INFO:   Vortex 8: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 13:13:46,237 INFO:   Vortex 9: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 13:13:46,788 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_twins_N9_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 13:13:46,788 INFO: Starting Non-Twin Vortices Optimization - N: 9, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 13:24:46,566 INFO: Optimization successful for Non-Twin Vortices - N = 9, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 13:24:46,566 INFO:   Vortex 1: A = 2.1677, phi = 3.2802, l = 2
+2024-10-17 13:24:46,566 INFO:   Vortex 2: A = 6.6055, phi = 1.2455, l = 2
+2024-10-17 13:24:46,566 INFO:   Vortex 3: A = 4.9686, phi = 0.6910, l = 1
+2024-10-17 13:24:46,566 INFO:   Vortex 4: A = 9.2036, phi = 6.0820, l = 3
+2024-10-17 13:24:46,566 INFO:   Vortex 5: A = 0.1702, phi = 0.8268, l = 3
+2024-10-17 13:24:46,566 INFO:   Vortex 6: A = 4.4165, phi = 0.3468, l = 2
+2024-10-17 13:24:46,566 INFO:   Vortex 7: A = 9.6246, phi = 2.7850, l = 3
+2024-10-17 13:24:46,566 INFO:   Vortex 8: A = 7.2291, phi = 2.3412, l = 3
+2024-10-17 13:24:46,566 INFO:   Vortex 9: A = 5.9266, phi = 5.7487, l = 3
+2024-10-17 13:24:47,184 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_non_twins_N9_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 13:24:47,184 INFO: Starting Twin Vortices Optimization - N: 10, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 13:37:29,312 INFO: Optimization successful for Twin Vortices - N = 10, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 13:37:29,312 INFO:   Vortex 1: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,312 INFO:   Vortex 2: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,312 INFO:   Vortex 3: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,312 INFO:   Vortex 4: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,313 INFO:   Vortex 5: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,313 INFO:   Vortex 6: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,313 INFO:   Vortex 7: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,313 INFO:   Vortex 8: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,313 INFO:   Vortex 9: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,313 INFO:   Vortex 10: A = 0.3168, phi = 3.4798, l = 1
+2024-10-17 13:37:29,899 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_twins_N10_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 13:37:29,899 INFO: Starting Non-Twin Vortices Optimization - N: 10, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 6.0, Objective: central_max_ring_min
+2024-10-17 13:49:37,525 INFO: Optimization successful for Non-Twin Vortices - N = 10, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 13:49:37,525 INFO:   Vortex 1: A = 0.7178, phi = 6.2012, l = 3
+2024-10-17 13:49:37,525 INFO:   Vortex 2: A = 1.0828, phi = 0.7821, l = 2
+2024-10-17 13:49:37,525 INFO:   Vortex 3: A = 5.6812, phi = 0.3658, l = 2
+2024-10-17 13:49:37,525 INFO:   Vortex 4: A = 9.5322, phi = 4.8132, l = 2
+2024-10-17 13:49:37,525 INFO:   Vortex 5: A = 1.9055, phi = 5.6313, l = 1
+2024-10-17 13:49:37,525 INFO:   Vortex 6: A = 7.3110, phi = 3.3103, l = 2
+2024-10-17 13:49:37,525 INFO:   Vortex 7: A = 3.2738, phi = 0.1814, l = 3
+2024-10-17 13:49:37,525 INFO:   Vortex 8: A = 0.8107, phi = 3.8291, l = 2
+2024-10-17 13:49:37,525 INFO:   Vortex 9: A = 5.0828, phi = 4.7885, l = 1
+2024-10-17 13:49:37,525 INFO:   Vortex 10: A = 9.8516, phi = 0.2889, l = 2
+2024-10-17 13:49:38,365 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_non_twins_N10_alpha0.5_rStart3.0_rEnd5.0_rPeripheral6.0_central_max_ring_min.png'.
+2024-10-17 13:49:38,366 INFO: Starting Twin Vortices Optimization - N: 6, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 7.0, Objective: central_max_ring_min
+2024-10-17 13:57:49,140 INFO: Optimization successful for Twin Vortices - N = 6, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 13:57:49,140 INFO:   Vortex 1: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 13:57:49,140 INFO:   Vortex 2: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 13:57:49,140 INFO:   Vortex 3: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 13:57:49,140 INFO:   Vortex 4: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 13:57:49,140 INFO:   Vortex 5: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 13:57:49,140 INFO:   Vortex 6: A = 0.4088, phi = 2.2128, l = 1
+2024-10-17 13:57:49,692 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_twins_N6_alpha0.5_rStart3.0_rEnd5.0_rPeripheral7.0_central_max_ring_min.png'.
+2024-10-17 13:57:49,693 INFO: Starting Non-Twin Vortices Optimization - N: 6, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 7.0, Objective: central_max_ring_min
+2024-10-17 14:05:33,991 INFO: Optimization successful for Non-Twin Vortices - N = 6, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 14:05:33,992 INFO:   Vortex 1: A = 1.2131, phi = 2.7376, l = 3
+2024-10-17 14:05:33,992 INFO:   Vortex 2: A = 9.6832, phi = 3.0093, l = 2
+2024-10-17 14:05:33,992 INFO:   Vortex 3: A = 5.6941, phi = 0.4358, l = 2
+2024-10-17 14:05:33,992 INFO:   Vortex 4: A = 2.9867, phi = 0.8944, l = 2
+2024-10-17 14:05:33,992 INFO:   Vortex 5: A = 2.2666, phi = 1.2530, l = 2
+2024-10-17 14:05:33,992 INFO:   Vortex 6: A = 6.7160, phi = 4.8819, l = 2
+2024-10-17 14:05:34,562 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_non_twins_N6_alpha0.5_rStart3.0_rEnd5.0_rPeripheral7.0_central_max_ring_min.png'.
+2024-10-17 14:05:34,562 INFO: Starting Twin Vortices Optimization - N: 7, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 7.0, Objective: central_max_ring_min
+2024-10-17 14:14:47,908 INFO: Optimization successful for Twin Vortices - N = 7, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 14:14:47,908 INFO:   Vortex 1: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 14:14:47,908 INFO:   Vortex 2: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 14:14:47,908 INFO:   Vortex 3: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 14:14:47,908 INFO:   Vortex 4: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 14:14:47,908 INFO:   Vortex 5: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 14:14:47,908 INFO:   Vortex 6: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 14:14:47,908 INFO:   Vortex 7: A = 0.3783, phi = 2.7782, l = 1
+2024-10-17 14:14:48,570 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_twins_N7_alpha0.5_rStart3.0_rEnd5.0_rPeripheral7.0_central_max_ring_min.png'.
+2024-10-17 14:14:48,570 INFO: Starting Non-Twin Vortices Optimization - N: 7, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 7.0, Objective: central_max_ring_min
+2024-10-17 14:23:42,524 INFO: Optimization successful for Non-Twin Vortices - N = 7, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 14:23:42,524 INFO:   Vortex 1: A = 9.9377, phi = 2.8986, l = 2
+2024-10-17 14:23:42,524 INFO:   Vortex 2: A = 2.0253, phi = 1.7094, l = 1
+2024-10-17 14:23:42,524 INFO:   Vortex 3: A = 1.1037, phi = 5.4263, l = 2
+2024-10-17 14:23:42,524 INFO:   Vortex 4: A = 2.0206, phi = 2.7333, l = 3
+2024-10-17 14:23:42,524 INFO:   Vortex 5: A = 6.4156, phi = 2.0017, l = 2
+2024-10-17 14:23:42,524 INFO:   Vortex 6: A = 9.8484, phi = 5.8739, l = 2
+2024-10-17 14:23:42,525 INFO:   Vortex 7: A = 0.1969, phi = 2.3620, l = 1
+2024-10-17 14:23:43,151 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_non_twins_N7_alpha0.5_rStart3.0_rEnd5.0_rPeripheral7.0_central_max_ring_min.png'.
+2024-10-17 14:23:43,151 INFO: Starting Twin Vortices Optimization - N: 8, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 7.0, Objective: central_max_ring_min
+2024-10-17 14:34:08,826 INFO: Optimization successful for Twin Vortices - N = 8, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 14:34:08,826 INFO:   Vortex 1: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 14:34:08,826 INFO:   Vortex 2: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 14:34:08,826 INFO:   Vortex 3: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 14:34:08,826 INFO:   Vortex 4: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 14:34:08,826 INFO:   Vortex 5: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 14:34:08,826 INFO:   Vortex 6: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 14:34:08,826 INFO:   Vortex 7: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 14:34:08,826 INFO:   Vortex 8: A = 0.3570, phi = 2.9492, l = 1
+2024-10-17 14:34:09,387 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_twins_N8_alpha0.5_rStart3.0_rEnd5.0_rPeripheral7.0_central_max_ring_min.png'.
+2024-10-17 14:34:09,388 INFO: Starting Non-Twin Vortices Optimization - N: 8, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 7.0, Objective: central_max_ring_min
+2024-10-17 14:43:49,321 INFO: Optimization successful for Non-Twin Vortices - N = 8, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 14:43:49,321 INFO:   Vortex 1: A = 2.9298, phi = 3.6861, l = 1
+2024-10-17 14:43:49,321 INFO:   Vortex 2: A = 2.2295, phi = 0.5626, l = 2
+2024-10-17 14:43:49,321 INFO:   Vortex 3: A = 0.2627, phi = 3.3591, l = 2
+2024-10-17 14:43:49,321 INFO:   Vortex 4: A = 8.3447, phi = 4.3967, l = 2
+2024-10-17 14:43:49,321 INFO:   Vortex 5: A = 2.1163, phi = 0.7075, l = 3
+2024-10-17 14:43:49,321 INFO:   Vortex 6: A = 2.6326, phi = 2.7213, l = 2
+2024-10-17 14:43:49,321 INFO:   Vortex 7: A = 4.5282, phi = 4.3630, l = 3
+2024-10-17 14:43:49,321 INFO:   Vortex 8: A = 0.5334, phi = 2.6751, l = 1
+2024-10-17 14:43:49,896 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_non_twins_N8_alpha0.5_rStart3.0_rEnd5.0_rPeripheral7.0_central_max_ring_min.png'.
+2024-10-17 14:43:49,896 INFO: Starting Twin Vortices Optimization - N: 9, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 7.0, Objective: central_max_ring_min
+2024-10-17 14:55:23,611 INFO: Optimization successful for Twin Vortices - N = 9, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 14:55:23,611 INFO:   Vortex 1: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 14:55:23,611 INFO:   Vortex 2: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 14:55:23,611 INFO:   Vortex 3: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 14:55:23,611 INFO:   Vortex 4: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 14:55:23,611 INFO:   Vortex 5: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 14:55:23,611 INFO:   Vortex 6: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 14:55:23,611 INFO:   Vortex 7: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 14:55:23,611 INFO:   Vortex 8: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 14:55:23,611 INFO:   Vortex 9: A = 0.3352, phi = 4.0362, l = 1
+2024-10-17 14:55:24,169 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_twins_N9_alpha0.5_rStart3.0_rEnd5.0_rPeripheral7.0_central_max_ring_min.png'.
+2024-10-17 14:55:24,169 INFO: Starting Non-Twin Vortices Optimization - N: 9, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 7.0, Objective: central_max_ring_min
+2024-10-17 15:06:18,444 INFO: Optimization successful for Non-Twin Vortices - N = 9, alpha = 0.5, Objective = central_max_ring_min:
+Power Required at Source: inf W
+System Efficiency: 0.0000
+
+2024-10-17 15:06:18,444 INFO:   Vortex 1: A = 2.1677, phi = 3.2802, l = 2
+2024-10-17 15:06:18,444 INFO:   Vortex 2: A = 6.6055, phi = 1.2455, l = 2
+2024-10-17 15:06:18,444 INFO:   Vortex 3: A = 4.9686, phi = 0.6910, l = 1
+2024-10-17 15:06:18,444 INFO:   Vortex 4: A = 9.2036, phi = 6.0820, l = 3
+2024-10-17 15:06:18,444 INFO:   Vortex 5: A = 0.1702, phi = 0.8268, l = 3
+2024-10-17 15:06:18,444 INFO:   Vortex 6: A = 4.4165, phi = 0.3468, l = 2
+2024-10-17 15:06:18,444 INFO:   Vortex 7: A = 9.6246, phi = 2.7850, l = 3
+2024-10-17 15:06:18,444 INFO:   Vortex 8: A = 7.2291, phi = 2.3412, l = 3
+2024-10-17 15:06:18,444 INFO:   Vortex 9: A = 5.9266, phi = 5.7487, l = 3
+2024-10-17 15:06:19,028 INFO: Saved intensity distribution plot to 'ml_runs/run_20241017_120919/intensity_non_twins_N9_alpha0.5_rStart3.0_rEnd5.0_rPeripheral7.0_central_max_ring_min.png'.
+2024-10-17 15:06:19,028 INFO: Starting Twin Vortices Optimization - N: 10, alpha: 0.5, r_ring_start: 3.0, r_ring_end: 5.0, r_peripheral_start: 7.0, Objective: central_max_ring_min
