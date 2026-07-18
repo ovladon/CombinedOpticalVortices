@@ -1,6 +1,7 @@
 \documentclass[preprint,12pt]{elsarticle}
 
 \usepackage{amsmath}
+\usepackage{amssymb}
 \usepackage{graphicx}
 \usepackage[colorlinks=true,allcolors=blue]{hyperref}
 \graphicspath{{figures/}}
@@ -38,12 +39,17 @@ $\desFrac\%$ cladding power) for a $1550$~nm, $1$~km horizontal link.
 In vacuum the selected beam maintains a $\desContrast$~dB guard band while
 delivering $\desPib\%$ of its power to a $3$~cm receiver.  Monte Carlo
 simulations over turbulence strengths $C_n^2 = 10^{-15}$--$10^{-13}\,
-\mathrm{m}^{-2/3}$ show that the guard band and the SIR asymmetry between
-receiver and off-axis probe persist into the strong-fluctuation regime
-(plane-wave Rytov variance up to \linkRytovMax), at the cost of a
-quantified power and scintillation penalty relative to an equal-power
-Gaussian beam.  We give the complete, tested simulation code and discuss
-the limits of the masking effect against mode-selective eavesdroppers.
+\mathrm{m}^{-2/3}$ (plane-wave Rytov variance $\sigma_R^2$ from
+\linkRytovMin{} to \linkRytovMax) quantify the operating envelope of the
+masking effect: the receiver stays signal-dominated
+($\approx+11$~dB SIR) at every strength, while the probe SIR rises from
+$\turbWeakEveSir$~dB in weak fluctuations to positive values once
+$\sigma_R^2 \gtrsim 1$---intensity-domain masking is a weak-fluctuation
+phenomenon, and we locate its breakdown at the standard weak/strong
+transition.  The guard band itself degrades gracefully and the composite
+beam tracks Gaussian scintillation and wander closely.  We give the
+complete, tested simulation code and discuss the limits of the masking
+effect against mode-selective eavesdroppers.
 \end{abstract}
 
 \begin{keyword}
@@ -287,18 +293,27 @@ within about one decibel of the Gaussian reference
 ($\turbWeakContrastGauss$~dB to $\turbStrongContrastGauss$~dB) across the
 entire range.
 
-\emph{(iii) The SIR asymmetry is large and robust.}  In the receiver
-aperture the data dominate the mask by $\turbWeakRxSir$~dB (weak) to
-$\turbStrongRxSir$~dB (strong).  At the worst-case probe position on the
-cladding ring---a $1$-cm-radius aperture placed where the leaked data
-power is maximal---the probe SIR is $\turbWeakEveSir$~dB in weak
-turbulence and $\turbStrongEveSir \pm \turbStrongEveSirStd$~dB in strong
-turbulence: the leaked data remain buried more than an order of magnitude
-below the unmodulated mask in every regime studied, while the absolute
-leaked data power at that position stays below
-$\turbStrongLeakClad\%$ of total power.  The equal-power Gaussian leaks a
-comparable or larger fraction ($\turbStrongLeakGauss\%$ in strong
-turbulence) with no mask over it at all.
+\emph{(iii) Masking is a weak-fluctuation phenomenon with a sharp
+operating envelope.}  In the receiver aperture the data dominate the mask
+by $\approx+11$~dB at every strength ($\turbWeakRxSir$~dB weak,
+$\turbStrongRxSir$~dB strong): turbulence never inverts the legitimate
+channel.  At the worst-case probe position on the cladding ring---a
+$1$-cm-radius aperture placed where the leaked data power is
+maximal---the probe SIR is $\turbWeakEveSir$~dB at
+$\sigma_R^2 = \rytovWeak$ and $\turbModAEveSir$~dB at
+$\sigma_R^2 = \rytovModA$: in the weak-fluctuation regime the leaked data
+sit well below the unmodulated mask.  The asymmetry collapses at the
+weak/strong transition: at $\sigma_R^2 = \rytovModB$ the mean probe SIR
+turns positive ($\turbModBEveSir$~dB), reaching
+$\turbStrongEveSir \pm \turbStrongEveSirStd$~dB at
+$\sigma_R^2 = \rytovStrong$, because turbulent scattering redistributes
+core power across the ring faster than it redistributes the mask.
+The absolute leaked data power remains small---$\turbStrongLeakClad\%$ of
+total power even in strong turbulence---and is consistently \emph{lower}
+than the $\turbStrongLeakGauss\%$ leaked by the equal-power Gaussian,
+which carries no mask at all.  The envelope is thus clean: below
+$\sigma_R^2 \approx 1$ the cladded beam denies a side probe both power
+and signal quality; above it, only the power advantage survives.
 
 \subsection{Leakage versus probe position}
 
@@ -334,8 +349,13 @@ reject much of the cladding light; conversely, turbulence-induced mixing
 between core and cladding fields makes clean separation harder in exactly
 the regimes where FSO links operate.  Quantifying that contest---and
 combining spatial masking with temporal scrambling of the cladding
-\cite{Fok2011}---is future work.  We therefore claim spatial confinement
-and intensity-domain masking, not information-theoretic secrecy.
+\cite{Fok2011}---is future work.  We claim spatial confinement and
+intensity-domain masking within the weak-fluctuation envelope quantified
+in Section~\ref{sec:results}, not information-theoretic secrecy; links
+intended to exploit the masking property should be budgeted for
+$\sigma_R^2 \lesssim 1$ (short ranges, larger apertures, or benign
+$C_n^2$), which is also where FSO links are ordinarily engineered to
+operate.
 
 \paragraph{Power and complexity cost.}  The mask consumes $\desFrac\%$ of
 transmit power and roughly $20$ percentage points of received power
@@ -363,11 +383,14 @@ $1550$~nm turbulent link.  A $450$-point design study selected a
 $\desNv$-vortex, $|\ell|=\desCharge$ cladding that sustains a
 $\approx\desContrast$~dB guard band in vacuum and degrades gracefully to
 $\approx\turbStrongContrastClad$~dB in strong turbulence, while the
-receiver stays signal-dominated ($+\turbStrongRxSir$~dB) and a worst-case
-side probe stays mask-dominated ($\turbStrongEveSir$~dB).  The cost is a
-quantified $\approx\desFrac\%$ power tax and a modest scintillation
-penalty.  The complete, unit-tested simulation package and all scripts
-reproducing this paper are openly available.
+receiver stays signal-dominated ($\approx+11$~dB SIR) at every strength
+studied.  The intensity-domain masking of sideways data leakage holds
+throughout the weak-fluctuation regime (probe SIR $\turbWeakEveSir$ to
+$\turbModAEveSir$~dB) and breaks down at the weak/strong transition
+$\sigma_R^2 \approx 1$---a quantified operating envelope for the
+technique.  The cost is a $\approx\desFrac\%$ power tax and a modest
+scintillation penalty.  The complete, unit-tested simulation package and
+all scripts reproducing this paper are openly available.
 
 \section*{Code and data availability}
 

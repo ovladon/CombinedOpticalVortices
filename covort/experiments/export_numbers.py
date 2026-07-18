@@ -62,8 +62,13 @@ def main():
     macro("vacPibGauss", e2["pib_gauss_total"][iz] * 100)
     macro("vacPibCore", e2["pib_core_only"][iz] * 100)
 
-    # Turbulence (exp3): weakest and strongest Cn2
-    for tag, ci in (("Weak", 0), ("Strong", len(cn2) - 1)):
+    # Rytov variance at each studied level
+    for tag, ci in (("Weak", 0), ("ModA", 1), ("ModB", 2), ("Strong", 3)):
+        macro(f"rytov{tag}", rytov_variance(cn2[ci], C.WAVELENGTH,
+                                            C.LINK_LENGTH), "{:.2f}")
+
+    # Turbulence (exp3), all four levels
+    for tag, ci in (("Weak", 0), ("ModA", 1), ("ModB", 2), ("Strong", 3)):
         m, s = stat("pib_cladded", ci)
         macro(f"turb{tag}PibClad", m * 100)
         macro(f"turb{tag}PibCladStd", s * 100)

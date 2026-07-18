@@ -48,21 +48,30 @@ def fig1_beam_structure():
     crop = float(d["crop_length"])  # physical side of stored maps
     ext = [-crop / 2 * 100, crop / 2 * 100] * 2  # cm
 
-    fig, axes = plt.subplots(2, 2, figsize=(4.7, 4.6))
-    panels = [("map_cladded_z0", "(a) vortex-cladded, z = 0"),
-              ("map_cladded_z1000", "(b) vortex-cladded, z = 1 km"),
+    fig = plt.figure(figsize=(4.7, 4.6))
+    gs = fig.add_gridspec(2, 3, height_ratios=[1.15, 1],
+                          hspace=0.45, wspace=0.35)
+    panels = [("map_cladded_z0", "(a) cladded, z = 0"),
+              ("map_cladded_z1000", "(b) cladded, z = 1 km"),
               ("map_gauss_total_z1000", "(c) Gaussian, z = 1 km")]
-    for ax, (key, title) in zip(axes.flat[:3], panels):
+    for col, (key, title) in enumerate(panels):
+        ax = fig.add_subplot(gs[0, col])
         m = d[key]
         im = ax.imshow(m / m.max(), extent=ext, origin="lower",
                        cmap="viridis", vmin=0, vmax=1)
-        ax.set_title(title, fontsize=8)
-        ax.set_xlabel("x [cm]")
-        ax.set_ylabel("y [cm]")
-    fig.colorbar(im, ax=axes.flat[:3].tolist(), shrink=0.8,
-                 label="normalized intensity")
+        ax.set_title(title, fontsize=7.5)
+        ax.set_xlabel("x [cm]", fontsize=7)
+        if col == 0:
+            ax.set_ylabel("y [cm]", fontsize=7)
+        else:
+            ax.set_yticklabels([])
+        ax.tick_params(labelsize=6.5)
+    cb = fig.colorbar(im, ax=fig.axes, location="top", shrink=0.6,
+                      pad=0.22, aspect=35)
+    cb.set_label("normalized intensity", fontsize=7)
+    cb.ax.tick_params(labelsize=6.5)
 
-    ax = axes.flat[3]
+    ax = fig.add_subplot(gs[1, :])
     r = d["prof_r"] * 100
     for key, color, label in [("prof_cladded_z1000", CB, "vortex-cladded"),
                               ("prof_gauss_total_z1000", CG, "Gaussian")]:
