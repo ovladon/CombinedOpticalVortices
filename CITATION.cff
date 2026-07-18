@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "covort: vortex-cladded optical beams — design, propagation, and turbulence resilience"
+authors:
+  - family-names: Belciug
+    given-names: Vlad
+    email: ovladonn@gmail.com
+version: 1.0.0
+date-released: 2026-07-18
+repository-code: "https://github.com/ovladon/CombinedOpticalVortices"
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
+keywords:
+  - optical vortices
+  - orbital angular momentum
+  - free-space optical communication
+  - atmospheric turbulence
+  - structured light

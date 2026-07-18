@@ -1,0 +1,10 @@
+{
+  "n_vortices": 16,
+  "r_ring": 0.065,
+  "charge": 3,
+  "clad_fraction": 0.3,
+  "phase_offset": 3.141592653589793,
+  "moat_contrast_db": 10.228147518855636,
+  "pib": 0.6252488468646121,
+  "w_vortex": 0.012
+}

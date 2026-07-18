@@ -1,0 +1,386 @@
+\documentclass[preprint,12pt]{elsarticle}
+
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\graphicspath{{figures/}}
+\input{numbers}
+
+\journal{Optics \& Laser Technology}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Vortex-cladded Gaussian beams: a self-referenced guard band and
+masking layer for free-space optical channels in atmospheric turbulence}
+
+\author[1]{Vlad Belciug\corref{cor1}}
+\ead{ovladonn@gmail.com}
+\cortext[cor1]{Corresponding author.}
+\affiliation[1]{organization={Independent researcher},
+  country={Romania}}
+
+\begin{abstract}
+We propose and numerically characterize a composite optical beam for
+free-space optical (FSO) links in which a fundamental Gaussian data channel
+is surrounded by a ring of $N$ off-axis optical vortices of alternating
+topological charge (a ``vortex cladding'').  The cladding serves two
+measurable functions: it bounds the data channel with an annular dark guard
+band, and it superimposes unmodulated light over the region where data
+power leaks sideways, degrading the signal-to-interference ratio (SIR)
+available to a simple intensity-detecting probe while leaving the on-axis
+receiver signal-dominated.  Using band-limited angular-spectrum propagation
+and split-step von K\'arm\'an phase screens---both validated against
+analytic results---we sweep $450$ cladding designs and select one
+($N=\desNv$, ring radius $\desRing$~cm, $|\ell|=\desCharge$,
+$\desFrac\%$ cladding power) for a $1550$~nm, $1$~km horizontal link.
+In vacuum the selected beam maintains a $\desContrast$~dB guard band while
+delivering $\desPib\%$ of its power to a $3$~cm receiver.  Monte Carlo
+simulations over turbulence strengths $C_n^2 = 10^{-15}$--$10^{-13}\,
+\mathrm{m}^{-2/3}$ show that the guard band and the SIR asymmetry between
+receiver and off-axis probe persist into the strong-fluctuation regime
+(plane-wave Rytov variance up to \linkRytovMax), at the cost of a
+quantified power and scintillation penalty relative to an equal-power
+Gaussian beam.  We give the complete, tested simulation code and discuss
+the limits of the masking effect against mode-selective eavesdroppers.
+\end{abstract}
+
+\begin{keyword}
+optical vortices \sep structured light \sep free-space optical
+communication \sep atmospheric turbulence \sep orbital angular momentum
+\sep physical-layer obscuration
+\end{keyword}
+
+\end{frontmatter}
+
+\section{Introduction}
+\label{sec:intro}
+
+Structured light carrying orbital angular momentum (OAM)
+\cite{Allen1992,Yao2011} has been intensively studied for free-space
+optical (FSO) communication, both as a multiplexing dimension
+\cite{Wang2012,Willner2015} and as a beam class whose propagation through
+atmospheric turbulence poses specific challenges: refractive-index
+fluctuations couple power between OAM modes and produce crosstalk and
+scintillation \cite{Paterson2005,Krenn2014}.  A substantial literature
+seeks beam structures that mitigate these effects, including perfect
+vortex beams with charge-independent ring radius
+\cite{Ostrovsky2013,Vaity2015}, annular vortex beams
+\cite{Cao2022}, and vortex beam arrays with engineered spiral spectra
+\cite{Yue2019}.
+
+These works share a common goal---protecting the \emph{information-bearing
+mode itself}---and typically encode data in the structured mode.  Here we
+take a complementary view: the data stay in the simplest, most
+turbulence-tolerant beam available (a fundamental Gaussian), and the
+structured light is used as passive infrastructure \emph{around} the data
+channel.  We call the resulting composite a \emph{vortex-cladded} beam, by
+analogy with the cladding of an optical fiber: a ring of $N$ off-axis
+vortices of alternating topological charge $\pm\ell$, co-propagating with
+the central Gaussian core, whose inner skirts interfere destructively to
+carve an annular dark \emph{guard band} between core and cladding.
+
+The cladding has a second, less obvious function.  Any physical beam
+leaks some data power outside the receiver aperture, and for a Gaussian
+beam that leaked light is a clean, weak copy of the signal.  In the
+vortex-cladded beam the leaked data power is spatially superimposed on
+strong \emph{unmodulated} cladding light, so a probe using direct
+intensity detection sees the data at a strongly negative
+signal-to-interference ratio (SIR), while the legitimate on-axis receiver
+remains signal-dominated.  This is a \emph{spatial-confinement and
+masking} property, quantifiable per aperture and per turbulence
+realization.  We emphasize from the outset what it is not: it is not
+cryptography, and it does not defeat an eavesdropper equipped with a
+mode-selective receiver (Section~\ref{sec:discussion}).
+
+The contributions of this paper are:
+(i)~a parametric design study ($450$ configurations) of the vortex
+cladding on a physically consistent numerical testbed;
+(ii)~a fairness-controlled Monte Carlo comparison against an equal-power
+Gaussian across four turbulence strengths spanning the weak- to
+strong-fluctuation regimes, using identical phase screens for all beams;
+(iii)~a component-resolved analysis, enabled by the linearity of the
+channel, that separates data power from mask power in any aperture and
+yields receiver and probe SIR directly; and
+(iv)~a complete, unit-tested, open simulation package reproducing every
+number and figure in this paper.
+
+\section{Beam construction and design}
+\label{sec:design}
+
+\subsection{Composite field}
+
+We work with scalar fields in the transverse plane $z=0$.  The composite
+beam is
+\begin{equation}
+E(\mathbf{r}) \;=\; \underbrace{A_c\,
+  e^{-\rho^2/w_c^2}}_{\text{data core}}
+\;+\; \underbrace{\sum_{n=1}^{N} A_v \left(\frac{\rho_n}{w_v}\right)^{|\ell_n|}
+  e^{-\rho_n^2/w_v^2}\, e^{\,i(\ell_n\theta_n + \phi)}}_{\text{vortex
+  cladding}},
+\label{eq:field}
+\end{equation}
+where $\rho = |\mathbf{r}|$, and $(\rho_n, \theta_n)$ are polar
+coordinates about the $n$-th vortex center, placed at angles $2\pi n/N$ on
+a circle of radius $R$.  Alternating charges $\ell_n = (-1)^n \ell$ give
+the cladding zero net OAM and make neighboring vortex skirts interfere
+destructively along the ring bisectors.  The common cladding phase $\phi$
+sets the interference condition between the inner cladding skirts and the
+core tail.  The amplitudes $A_c, A_v$ are fixed by two constraints: total
+power $P=1$~W and a prescribed cladding power fraction $f$.
+
+Only the core is data-modulated; the cladding is static.  Because
+free-space propagation and thin phase screens are linear operations, the
+received field is exactly the sum of the separately propagated core and
+cladding, which we exploit to resolve data and mask power in any aperture.
+
+\subsection{Design sweep}
+\label{sec:sweep}
+
+We evaluated all $450$ combinations of
+$N \in \{6, 8, 10, 12, 16\}$,
+$R \in \{5.5, 6.0, 6.5, 7.0, 7.5\}$~cm,
+$|\ell| \in \{1,2,3\}$,
+$f \in \{0.3, 0.5, 0.7\}$, and
+$\phi \in \{0, \pi\}$,
+with $w_c = 2.5$~cm and $w_v = \desWv$~mm, after vacuum propagation to the
+receiver plane $z = 1$~km.  Two figures of merit are computed there with
+fixed geometry, identical for every design: the \emph{guard-band
+contrast} $C = 10\log_{10}(\langle I\rangle_{\mathrm{core}} /
+\langle I\rangle_{\mathrm{guard}})$, with the core disc of radius
+$2.5$~cm and the guard annulus spanning $3.3$--$4.8$~cm; and the fraction
+of total power delivered through the $3$-cm-radius receiver aperture
+(power in bucket, PIB).  The selected design maximizes $C$ subject to
+$\mathrm{PIB} \geq 0.5$: $N=\desNv$ vortices, $R = \desRing$~cm,
+$|\ell| = \desCharge$, $f = \desFrac\%$, $\phi = \pi$, reaching
+$C = \desContrast$~dB with $\mathrm{PIB} = \desPib\%$
+(Fig.~\ref{fig:design}).  Large $N$ with $|\ell|=3$ wins because the
+$16$ overlapping skirts form a quasi-continuous ring whose inner edge is
+steep, while the anti-phase condition $\phi=\pi$ deepens the destructive
+overlap with the core tail.
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{fig5_design.pdf}
+\caption{Design sweep (Sec.~\ref{sec:sweep}).
+(a)~Guard-band contrast at $z=1$~km versus ring radius for the selected
+charge, phase, and cladding fraction, by number of vortices $N$.
+(b)~All $450$ designs in the contrast--PIB plane; the star marks the
+selected design.}
+\label{fig:design}
+\end{figure}
+
+\section{Numerical methods and validation}
+\label{sec:methods}
+
+\subsection{Propagation}
+
+Fields are sampled on a $1024\times1024$ grid of side $35$~cm
+($\Delta x = 0.34$~mm) at $\lambda = 1550$~nm.  Vacuum propagation uses
+the angular-spectrum method with the band limit of Matsushima and
+Shimobaba \cite{Matsushima2009} to suppress transfer-function aliasing.
+Turbulent propagation uses the symmetric split-step scheme
+\cite{Schmidt2010} with $10$ equidistant von K\'arm\'an phase screens
+over the $1$~km path, inner scale $l_0 = 5$~mm and outer scale
+$L_0 = 50$~m.  Screens are synthesized by the FFT method with three
+levels of subharmonic low-frequency compensation \cite{Lane1992}.
+
+\subsection{Validation}
+
+The test suite (\texttt{tests/test\_physics.py}) verifies:
+energy conservation to $10^{-3}$;
+Gaussian beam width and on-axis intensity versus the analytic diffraction
+solution to $1$--$2\%$ over $0.2$--$1.5$~km;
+preservation of the on-axis null of a charge-1 vortex;
+exact inversion under backward propagation;
+power normalization of the composite beam;
+near-zero net OAM of the alternating cladding; and
+the phase structure function of synthesized screens against
+$D_\varphi(r) = 6.88\,(r/r_0)^{5/3}$ within statistical tolerance in the
+inertial range.
+
+\subsection{Turbulence conditions and fairness protocol}
+
+We study $C_n^2 \in \{10^{-15}, 10^{-14}, 5\times10^{-14},
+10^{-13}\}\,\mathrm{m}^{-2/3}$ on the uniform horizontal path,
+corresponding to plane-wave Rytov variances $\sigma_R^2$ from
+\linkRytovMin{} to \linkRytovMax{} and Fried parameters from
+\linkRzeroMax~cm down to \linkRzeroMin~cm---weak to strong fluctuation
+conditions with $D/r_0$ of order unity for the apertures used
+\cite{Andrews2005}.  For each of $100$ realizations per strength, one
+screen stack is generated (seeded deterministically) and \emph{all} beams
+are propagated through that same stack: the cladded beam's core and
+cladding components separately (their coherent sum is the received
+composite beam), and an equal-total-power Gaussian of the same core
+waist.  All metrics use identical grids and apertures.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Vacuum propagation}
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{fig1_structure.pdf}
+\caption{Structure of the selected vortex-cladded beam.
+(a)~Transmitted intensity ($z=0$).  (b)~After $1$~km of vacuum
+propagation.  (c)~Equal-power Gaussian reference at $1$~km.
+(d)~Azimuthally averaged radial profiles at $1$~km; the shaded band is
+the guard annulus.}
+\label{fig:structure}
+\end{figure}
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{fig2_vacuum.pdf}
+\caption{Vacuum evolution of (a) guard-band contrast and (b) received
+power fraction, for the cladded beam, the equal-total-power Gaussian, and
+the bare core carrying only its $1-f$ share of the power.}
+\label{fig:vacuum}
+\end{figure}
+
+Figure~\ref{fig:structure} shows the selected beam at the transmitter and
+after $1$~km, with the equal-power Gaussian for reference, and
+Fig.~\ref{fig:vacuum} the evolution of both figures of merit with
+distance.  At the design distance the cladded beam holds a
+$\vacContrastClad$~dB guard band---within a decibel of the
+$\vacContrastGauss$~dB of the Gaussian, whose tails happen to decay
+through the same annulus---while delivering $\vacPibClad\%$ of total
+power to the receiver against the Gaussian's $\vacPibGauss\%$.  The
+difference is the price of the mask: the cladding carries $\desFrac\%$ of
+the power, and the bare core alone would deliver $\vacPibCore\%$.  Beyond
+the design distance the cladding ring diffracts inward and the guard band
+degrades for all beams alike.
+
+\subsection{Turbulence}
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{fig3_turbulence.pdf}
+\caption{Monte Carlo results ($100$ realizations per point, error bars are
+one standard deviation over realizations).
+(a)~Received power fraction.  (b)~Aperture scintillation index.
+(c)~Centroid wander.  (d)~SIR in the receiver aperture and at the
+worst-case probe position on the cladding ring.}
+\label{fig:turbulence}
+\end{figure}
+
+Figure~\ref{fig:turbulence} summarizes the Monte Carlo study.  Three
+observations matter.
+
+\emph{(i) The data channel behaves like a (slightly poorer) Gaussian
+link.}  Received power falls from $\turbWeakPibClad\%$ to
+$\turbStrongPibClad\%$ of total power between the weakest and strongest
+turbulence, versus $\turbWeakPibGauss\%$ to $\turbStrongPibGauss\%$ for
+the Gaussian; aperture scintillation reaches
+$\sigma_P^2=\turbStrongScintClad$ versus $\turbStrongScintGauss$.  The
+cladded beam pays its constant $\approx\desFrac\%$ mask tax and a modest
+scintillation penalty, but shows no catastrophic structural instability:
+the alternating-charge ring, having zero net OAM, does not unravel the
+core.
+
+\emph{(ii) The guard band survives turbulence.}  Mean guard-band contrast
+degrades from $\turbWeakContrastClad$~dB (weak) to
+$\turbStrongContrastClad$~dB (strong) for the cladded beam, remaining
+within about one decibel of the Gaussian reference
+($\turbWeakContrastGauss$~dB to $\turbStrongContrastGauss$~dB) across the
+entire range.
+
+\emph{(iii) The SIR asymmetry is large and robust.}  In the receiver
+aperture the data dominate the mask by $\turbWeakRxSir$~dB (weak) to
+$\turbStrongRxSir$~dB (strong).  At the worst-case probe position on the
+cladding ring---a $1$-cm-radius aperture placed where the leaked data
+power is maximal---the probe SIR is $\turbWeakEveSir$~dB in weak
+turbulence and $\turbStrongEveSir \pm \turbStrongEveSirStd$~dB in strong
+turbulence: the leaked data remain buried more than an order of magnitude
+below the unmodulated mask in every regime studied, while the absolute
+leaked data power at that position stays below
+$\turbStrongLeakClad\%$ of total power.  The equal-power Gaussian leaks a
+comparable or larger fraction ($\turbStrongLeakGauss\%$ in strong
+turbulence) with no mask over it at all.
+
+\subsection{Leakage versus probe position}
+
+\begin{figure}[tb]
+\centering
+\includegraphics[width=\linewidth]{fig4_interception.pdf}
+\caption{(a)~Worst-case data power collected by a $1$-cm probe versus its
+radial offset, in vacuum and in turbulence
+($C_n^2 = 10^{-14}\,\mathrm{m}^{-2/3}$, mean of $50$ realizations).
+(b)~Probe SIR for the cladded beam; shading is one standard deviation.}
+\label{fig:interception}
+\end{figure}
+
+Figure~\ref{fig:interception} scans the probe offset.  For the cladded
+beam the probe SIR stays strongly negative over the whole cladding region
+(at the ring radius: $\scanVacSir$~dB in vacuum,
+$\scanTurbSir \pm \scanTurbSirStd$~dB in turbulence), turning positive
+only far outside, where the absolute leaked power is negligible.  The
+Gaussian's leakage decays faster with offset in vacuum---its tails are
+clean ex\-po\-nen\-tials---but every photon of it is unmasked signal.
+The two beams thus offer different security postures: the Gaussian
+minimizes leaked \emph{power}, the cladded beam minimizes leaked
+\emph{signal quality}, and does so robustly under turbulence.
+
+\section{Discussion and limitations}
+\label{sec:discussion}
+
+\paragraph{Threat model.}  The masking effect quantified here applies to
+a probe using direct intensity detection within the beam's footprint.  A
+sophisticated eavesdropper with a coherent, mode-selective receiver
+could in principle project onto the (known or estimated) core mode and
+reject much of the cladding light; conversely, turbulence-induced mixing
+between core and cladding fields makes clean separation harder in exactly
+the regimes where FSO links operate.  Quantifying that contest---and
+combining spatial masking with temporal scrambling of the cladding
+\cite{Fok2011}---is future work.  We therefore claim spatial confinement
+and intensity-domain masking, not information-theoretic secrecy.
+
+\paragraph{Power and complexity cost.}  The mask consumes $\desFrac\%$ of
+transmit power and roughly $20$ percentage points of received power
+relative to an all-in Gaussian at the same total power.  Generation
+requires a single phase-and-amplitude hologram (e.g., on a spatial light
+modulator or a fixed diffractive element), since Eq.~(\ref{eq:field}) is
+a fixed coherent field; no fast modulation of the cladding is needed.
+
+\paragraph{Model limitations.}  The study is scalar and monochromatic;
+it neglects transmitter/receiver pointing error, aperture truncation at
+the transmitter, absorption, and receiver noise (the SIR results are
+therefore channel properties, not link-budget statements).  The
+turbulence model is a uniform-$C_n^2$ horizontal path with
+von K\'arm\'an statistics; slant paths and non-Kolmogorov conditions are
+untested.  All conclusions are numerical; an experimental demonstration
+with an SLM-generated cladding is the natural next step.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We introduced vortex-cladded Gaussian beams---a data-carrying Gaussian
+core inside a ring of alternating-charge off-axis vortices---and
+characterized them on a validated numerical testbed over a $1$~km,
+$1550$~nm turbulent link.  A $450$-point design study selected a
+$\desNv$-vortex, $|\ell|=\desCharge$ cladding that sustains a
+$\approx\desContrast$~dB guard band in vacuum and degrades gracefully to
+$\approx\turbStrongContrastClad$~dB in strong turbulence, while the
+receiver stays signal-dominated ($+\turbStrongRxSir$~dB) and a worst-case
+side probe stays mask-dominated ($\turbStrongEveSir$~dB).  The cost is a
+quantified $\approx\desFrac\%$ power tax and a modest scintillation
+penalty.  The complete, unit-tested simulation package and all scripts
+reproducing this paper are openly available.
+
+\section*{Code and data availability}
+
+The \texttt{covort} package, all experiment scripts, seeds, and the data
+behind every figure are available at
+\url{https://github.com/ovladon/CombinedOpticalVortices} (PolyForm
+Noncommercial license; commercial licensing available from the author).
+
+\section*{Declaration of competing interest}
+
+The author declares no competing financial interests.
+
+\bibliographystyle{elsarticle-num}
+\bibliography{refs}
+
+\end{document}
